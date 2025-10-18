@@ -1,0 +1,92 @@
+[
+  {
+    "rank": 1,
+    "username": "parfen01",
+    "rating": 2055,
+    "points": 31,
+    "tie_break": 0,
+    "provisional": false,
+    "rounds_played": 10
+  },
+  {
+    "rank": 2,
+    "username": "andzh1",
+    "rating": 1943,
+    "points": 18,
+    "tie_break": 0,
+    "provisional": false,
+    "rounds_played": 10
+  },
+  {
+    "rank": 3,
+    "username": "Pegrin",
+    "rating": 1582,
+    "points": 15,
+    "tie_break": 0,
+    "provisional": false,
+    "rounds_played": 16
+  },
+  {
+    "rank": 4,
+    "username": "uninvited",
+    "rating": 1838,
+    "points": 14,
+    "tie_break": 0,
+    "provisional": false,
+    "rounds_played": 12
+  },
+  {
+    "rank": 5,
+    "username": "vadim1991er",
+    "rating": 1522,
+    "points": 8,
+    "tie_break": 0,
+    "provisional": false,
+    "rounds_played": 9
+  },
+  {
+    "rank": 6,
+    "username": "Sangvinium",
+    "rating": 1576,
+    "points": 2,
+    "tie_break": 0,
+    "provisional": false,
+    "rounds_played": 1
+  },
+  {
+    "rank": 7,
+    "username": "maximkaaa",
+    "rating": 2021,
+    "points": 2,
+    "tie_break": 0,
+    "provisional": false,
+    "rounds_played": 2
+  },
+  {
+    "rank": 8,
+    "username": "Sypoo",
+    "rating": 1784,
+    "points": 0,
+    "tie_break": 0,
+    "provisional": false,
+    "rounds_played": 0
+  },
+  {
+    "rank": 9,
+    "username": "Alexandrabax",
+    "rating": 1500,
+    "points": 0,
+    "tie_break": 0,
+    "provisional": true,
+    "rounds_played": 0
+  },
+  {
+    "rank": 10,
+    "username": "kecheshir",
+    "rating": 1148,
+    "points": 0,
+    "tie_break": 0,
+    "provisional": false,
+    "rounds_played": 1
+  }
+]

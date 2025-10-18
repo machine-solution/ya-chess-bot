@@ -1,0 +1,38 @@
+[
+  {
+    "rank": 1,
+    "username": "Yarichegg",
+    "rating": 1025,
+    "points": 3,
+    "tie_break": 5,
+    "provisional": false,
+    "rounds_played": 3
+  },
+  {
+    "rank": 2,
+    "username": "Tsynovkin",
+    "rating": 1011,
+    "points": 2,
+    "tie_break": 1.5,
+    "provisional": false,
+    "rounds_played": 3
+  },
+  {
+    "rank": 3,
+    "username": "slik1977",
+    "rating": 851,
+    "points": 1,
+    "tie_break": 1,
+    "provisional": false,
+    "rounds_played": 3
+  },
+  {
+    "rank": 4,
+    "username": "pandavruande",
+    "rating": 730,
+    "points": 0.5,
+    "tie_break": 0,
+    "provisional": false,
+    "rounds_played": 0
+  }
+]

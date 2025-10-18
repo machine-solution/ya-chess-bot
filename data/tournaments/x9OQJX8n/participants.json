@@ -1,0 +1,407 @@
+[
+  {
+    "rank": 1,
+    "username": "amatyukh",
+    "rating": 2247,
+    "points": 7.5,
+    "tie_break": 42,
+    "provisional": false,
+    "rounds_played": 9
+  },
+  {
+    "rank": 2,
+    "username": "BlackBoarder",
+    "rating": 2586,
+    "points": 7,
+    "tie_break": 32.5,
+    "provisional": false,
+    "rounds_played": 9
+  },
+  {
+    "rank": 3,
+    "username": "Gone4336",
+    "rating": 1815,
+    "points": 6.5,
+    "tie_break": 26.25,
+    "provisional": false,
+    "rounds_played": 9
+  },
+  {
+    "rank": 4,
+    "username": "irekchek",
+    "rating": 2187,
+    "points": 6,
+    "tie_break": 33.5,
+    "provisional": false,
+    "rounds_played": 9
+  },
+  {
+    "rank": 5,
+    "username": "mnn1",
+    "rating": 2242,
+    "points": 6,
+    "tie_break": 29.5,
+    "provisional": false,
+    "rounds_played": 9
+  },
+  {
+    "rank": 6,
+    "username": "iOgurkov",
+    "rating": 1959,
+    "points": 6,
+    "tie_break": 25,
+    "provisional": false,
+    "rounds_played": 9
+  },
+  {
+    "rank": 7,
+    "username": "MorLeoAlex2000",
+    "rating": 2120,
+    "points": 6,
+    "tie_break": 23,
+    "provisional": false,
+    "rounds_played": 9
+  },
+  {
+    "rank": 8,
+    "username": "Ygrex256",
+    "rating": 1752,
+    "points": 5.5,
+    "tie_break": 24.5,
+    "provisional": false,
+    "rounds_played": 9
+  },
+  {
+    "rank": 9,
+    "username": "Mikhail_Pavloff",
+    "rating": 1805,
+    "points": 5.5,
+    "tie_break": 23.75,
+    "provisional": true,
+    "rounds_played": 9
+  },
+  {
+    "rank": 10,
+    "username": "machine_solution",
+    "rating": 1970,
+    "points": 5.5,
+    "tie_break": 23,
+    "provisional": false,
+    "rounds_played": 9
+  },
+  {
+    "rank": 11,
+    "username": "nikitaaaa",
+    "rating": 1955,
+    "points": 5.5,
+    "tie_break": 21.75,
+    "provisional": false,
+    "rounds_played": 9
+  },
+  {
+    "rank": 12,
+    "username": "Pashteticus",
+    "rating": 1594,
+    "points": 5,
+    "tie_break": 22,
+    "provisional": false,
+    "rounds_played": 9
+  },
+  {
+    "rank": 13,
+    "username": "konstartyom",
+    "rating": 2102,
+    "points": 5,
+    "tie_break": 21.75,
+    "provisional": false,
+    "rounds_played": 9
+  },
+  {
+    "rank": 14,
+    "username": "yautowka",
+    "rating": 1838,
+    "points": 5,
+    "tie_break": 20,
+    "provisional": false,
+    "rounds_played": 9
+  },
+  {
+    "rank": 15,
+    "username": "K_p_bi_c_a",
+    "rating": 2042,
+    "points": 5,
+    "tie_break": 18,
+    "provisional": false,
+    "rounds_played": 9
+  },
+  {
+    "rank": 16,
+    "username": "NDPop",
+    "rating": 1746,
+    "points": 5,
+    "tie_break": 16,
+    "provisional": false,
+    "rounds_played": 9
+  },
+  {
+    "rank": 17,
+    "username": "Vaneshik",
+    "rating": 1309,
+    "points": 5,
+    "tie_break": 15.5,
+    "provisional": false,
+    "rounds_played": 9
+  },
+  {
+    "rank": 18,
+    "username": "adshish",
+    "rating": 1201,
+    "points": 4,
+    "tie_break": 16.5,
+    "provisional": true,
+    "rounds_played": 9
+  },
+  {
+    "rank": 19,
+    "username": "nob1ex",
+    "rating": 1284,
+    "points": 4,
+    "tie_break": 16,
+    "provisional": false,
+    "rounds_played": 9
+  },
+  {
+    "rank": 20,
+    "username": "mu1878",
+    "rating": 1557,
+    "points": 4,
+    "tie_break": 13,
+    "provisional": false,
+    "rounds_played": 9
+  },
+  {
+    "rank": 21,
+    "username": "SlayZar",
+    "rating": 1485,
+    "points": 4,
+    "tie_break": 10.5,
+    "provisional": false,
+    "rounds_played": 7
+  },
+  {
+    "rank": 22,
+    "username": "kenny1847",
+    "rating": 1535,
+    "points": 4,
+    "tie_break": 10,
+    "provisional": false,
+    "rounds_played": 7
+  },
+  {
+    "rank": 23,
+    "username": "nikolayfilippov",
+    "rating": 1484,
+    "points": 4,
+    "tie_break": 9,
+    "provisional": true,
+    "rounds_played": 9
+  },
+  {
+    "rank": 24,
+    "username": "Vikt_02",
+    "rating": 1097,
+    "points": 4,
+    "tie_break": 7.5,
+    "provisional": false,
+    "rounds_played": 9
+  },
+  {
+    "rank": 25,
+    "username": "f_a_morozov",
+    "rating": 1244,
+    "points": 4,
+    "tie_break": 7,
+    "provisional": true,
+    "rounds_played": 9
+  },
+  {
+    "rank": 26,
+    "username": "parfen01",
+    "rating": 2086,
+    "points": 3.5,
+    "tie_break": 13.25,
+    "provisional": false,
+    "rounds_played": 5
+  },
+  {
+    "rank": 27,
+    "username": "nadirbekovnadir",
+    "rating": 1550,
+    "points": 3.5,
+    "tie_break": 6.5,
+    "provisional": false,
+    "rounds_played": 8
+  },
+  {
+    "rank": 28,
+    "username": "CharlesMilverton",
+    "rating": 1557,
+    "points": 3.5,
+    "tie_break": 5.5,
+    "provisional": false,
+    "rounds_played": 5
+  },
+  {
+    "rank": 29,
+    "username": "Lexasovsky",
+    "rating": 891,
+    "points": 2,
+    "tie_break": 7.5,
+    "provisional": false,
+    "rounds_played": 7
+  },
+  {
+    "rank": 30,
+    "username": "DIONISSSSSS",
+    "rating": 1613,
+    "points": 2,
+    "tie_break": 6,
+    "provisional": false,
+    "rounds_played": 7
+  },
+  {
+    "rank": 31,
+    "username": "LichiRichiRa",
+    "rating": 2161,
+    "points": 2,
+    "tie_break": 5.5,
+    "provisional": false,
+    "rounds_played": 4
+  },
+  {
+    "rank": 32,
+    "username": "DiHASTRO",
+    "rating": 1072,
+    "points": 2,
+    "tie_break": 3,
+    "provisional": true,
+    "rounds_played": 9
+  },
+  {
+    "rank": 33,
+    "username": "Obroten54",
+    "rating": 1639,
+    "points": 2,
+    "tie_break": 2,
+    "provisional": false,
+    "rounds_played": 4
+  },
+  {
+    "rank": 34,
+    "username": "PeppaMom",
+    "rating": 864,
+    "points": 1,
+    "tie_break": 2,
+    "provisional": true,
+    "rounds_played": 9
+  },
+  {
+    "rank": 35,
+    "username": "isussden",
+    "rating": 1386,
+    "points": 1,
+    "tie_break": 0,
+    "provisional": true,
+    "rounds_played": 2
+  },
+  {
+    "rank": 36,
+    "username": "mar1k63",
+    "rating": 1193,
+    "points": 1,
+    "tie_break": 0,
+    "provisional": false,
+    "rounds_played": 2
+  },
+  {
+    "rank": 37,
+    "username": "uninvited",
+    "rating": 1805,
+    "points": 0.5,
+    "tie_break": 0,
+    "provisional": false,
+    "rounds_played": 0
+  },
+  {
+    "rank": 38,
+    "username": "kolzuk",
+    "rating": 1060,
+    "points": 0.5,
+    "tie_break": 0,
+    "provisional": false,
+    "rounds_played": 4
+  },
+  {
+    "rank": 39,
+    "username": "IvanShugarov",
+    "rating": 1682,
+    "points": 0,
+    "tie_break": 0,
+    "provisional": true,
+    "rounds_played": 1
+  },
+  {
+    "rank": 40,
+    "username": "Solodaleks",
+    "rating": 1500,
+    "points": 0,
+    "tie_break": 0,
+    "provisional": true,
+    "rounds_played": 1
+  },
+  {
+    "rank": 41,
+    "username": "zhandosayupov",
+    "rating": 1500,
+    "points": 0,
+    "tie_break": 0,
+    "provisional": true,
+    "rounds_played": 1
+  },
+  {
+    "rank": 42,
+    "username": "gleb4321",
+    "rating": 1428,
+    "points": 0,
+    "tie_break": 0,
+    "provisional": true,
+    "rounds_played": 2
+  },
+  {
+    "rank": 43,
+    "username": "yarven",
+    "rating": 1898,
+    "points": 0,
+    "tie_break": 0,
+    "provisional": false,
+    "rounds_played": 1
+  },
+  {
+    "rank": 44,
+    "username": "Polivator",
+    "rating": 1858,
+    "points": 0,
+    "tie_break": 0,
+    "provisional": true,
+    "rounds_played": 1
+  },
+  {
+    "rank": 45,
+    "username": "sergiusnick",
+    "rating": 1777,
+    "points": 0,
+    "tie_break": 0,
+    "provisional": true,
+    "rounds_played": 1
+  }
+]

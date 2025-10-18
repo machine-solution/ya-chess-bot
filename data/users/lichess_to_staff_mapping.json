@@ -1,0 +1,2054 @@
+{
+  "mordet": {
+    "staff_login": "mordeth",
+    "full_name": "Дмитрий Распопов"
+  },
+  "LichiRichiRa": {
+    "staff_login": "vaneevai",
+    "full_name": "Ванеев Андрей"
+  },
+  "nikolayink": {
+    "staff_login": "nikolayink",
+    "full_name": "Николай Инкатов"
+  },
+  "vyukov3": {
+    "staff_login": "vyukov3",
+    "full_name": "Никита Вьюков"
+  },
+  "MaximPoryvay": {
+    "staff_login": "maksimporyvai",
+    "full_name": "Максим Порывай"
+  },
+  "AlevtinaIzimetova": {
+    "staff_login": "a-izimetova",
+    "full_name": "Алевтина Изиметова"
+  },
+  "kenny1847": {
+    "staff_login": "kenny1847",
+    "full_name": "Danil Dulin"
+  },
+  "yautowka": {
+    "staff_login": "avgolenkov",
+    "full_name": "Алексей Голенков"
+  },
+  "avshipilov": {
+    "staff_login": "avshipilov",
+    "full_name": "Артем Шипилов"
+  },
+  "ushak_pasha": {
+    "staff_login": "stanevich",
+    "full_name": "Дмитрий Станевич"
+  },
+  "ViK14": {
+    "staff_login": "vikarp21",
+    "full_name": "Виктор Карпенко"
+  },
+  "irekchek": {
+    "staff_login": "irekchek",
+    "full_name": "Ирек Галиев"
+  },
+  "MorLeoAlex2000": {
+    "staff_login": "pomoraleo",
+    "full_name": "Леонид Морозов"
+  },
+  "DenisFeo": {
+    "staff_login": "denisfeo523",
+    "full_name": "Феоктистов Денис"
+  },
+  "mixagol": {
+    "staff_login": "mixagol",
+    "full_name": "Михаил Голышев"
+  },
+  "MurderMitten93": {
+    "staff_login": "ilyacookie",
+    "full_name": "Илья Алексеев"
+  },
+  "vrmaks": {
+    "staff_login": "vrmaks",
+    "full_name": "Vadim Maksyutov"
+  },
+  "Ygrex256": {
+    "staff_login": "wind-eagle",
+    "full_name": "Антон Керножицкий"
+  },
+  "f_a_morozov": {
+    "staff_login": "fedor-morozov",
+    "full_name": "Морозов"
+  },
+  "serg_alb": {
+    "staff_login": "sergbalakhnin",
+    "full_name": "Сергей Балахнин"
+  },
+  "MAKCNM28": {
+    "staff_login": "diakovmaksim",
+    "full_name": "Дьяков Максим"
+  },
+  "Vikt_02": {
+    "staff_login": "vikt1305",
+    "full_name": "Виктор Селезнев"
+  },
+  "Pashteticus": {
+    "staff_login": "pashteticus",
+    "full_name": "Павел Ильин"
+  },
+  "ladine0n": {
+    "staff_login": "ladine0n",
+    "full_name": "Владислав Кораблинов"
+  },
+  "Obroten54": {
+    "staff_login": "akonduktorov",
+    "full_name": "Артём Кондукторов"
+  },
+  "lyapital": {
+    "staff_login": "Lyapital",
+    "full_name": "Анастасия Лящевская"
+  },
+  "Raito-kun": {
+    "staff_login": "leushin",
+    "full_name": "Кеша Леушин"
+  },
+  "VedSys": {
+    "staff_login": "vedsys",
+    "full_name": "Ведерников Ярослав"
+  },
+  "axtrace": {
+    "staff_login": "sofinma",
+    "full_name": "Матвей Софьин"
+  },
+  "MaxKazak": {
+    "staff_login": "maxkazak",
+    "full_name": "Максим Казаков"
+  },
+  "KirItmo": {
+    "staff_login": "tankovskiyko",
+    "full_name": "Танковский Кирилл"
+  },
+  "nikitaaaa": {
+    "staff_login": "nvdenisov2002",
+    "full_name": "Никита Денисов"
+  },
+  "nikolayfilippov": {
+    "staff_login": "filippov-nn",
+    "full_name": "Николай Филиппов"
+  },
+  "uninvited": {
+    "staff_login": "miplot",
+    "full_name": "Михаил Плоткин"
+  },
+  "ildar-faizov": {
+    "staff_login": "ildarfaizov",
+    "full_name": "Ильдар Фаизов"
+  },
+  "dzyura_christopher": {
+    "staff_login": "cdzyura171",
+    "full_name": "Христофор Дзюра"
+  },
+  "LostFlim": {
+    "staff_login": "nutvok",
+    "full_name": "Николай Ковтун"
+  },
+  "isussden": {
+    "staff_login": "isupden",
+    "full_name": "Денис Исупов"
+  },
+  "ilove_jokes": {
+    "staff_login": "ivanz5",
+    "full_name": "Иван Жуков"
+  },
+  "paigusov": {
+    "staff_login": "paigusov",
+    "full_name": "Андрей Пайгусов"
+  },
+  "gegorm": {
+    "staff_login": "gormulinskiy",
+    "full_name": "Геннадий Гормулинский"
+  },
+  "CharlesMilverton": {
+    "staff_login": "vaganovfyodor",
+    "full_name": "Федор Ваганов"
+  },
+  "NikitaButov": {
+    "staff_login": "f1owly",
+    "full_name": "Никита Бутов"
+  },
+  "mnn1": {
+    "staff_login": "medvedevnn",
+    "full_name": "Никита Медведев"
+  },
+  "Gulvan2": {
+    "staff_login": "gulvan",
+    "full_name": "Никита Гуляев"
+  },
+  "vlad3778": {
+    "staff_login": "vvklopov",
+    "full_name": "Владислав Клопов"
+  },
+  "heliosphan31": {
+    "staff_login": "v-glvch",
+    "full_name": "Виталий Главчанский"
+  },
+  "S_bread": {
+    "staff_login": "sbread",
+    "full_name": "Даниил Осипов"
+  },
+  "romarotsker": {
+    "staff_login": "rokeakh",
+    "full_name": "Роман Рокеах"
+  },
+  "lesha2002": {
+    "staff_login": "nitrocoloraze",
+    "full_name": "Алексей Матвиенко"
+  },
+  "python_ess": {
+    "staff_login": "psokovykh",
+    "full_name": "Петр Соковых"
+  },
+  "konstartyom": {
+    "staff_login": "konstartyom",
+    "full_name": "Константин Артём"
+  },
+  "debbagger": {
+    "staff_login": "ykotov27",
+    "full_name": "Котов Юрий"
+  },
+  "zeeto": {
+    "staff_login": "zeeto",
+    "full_name": "Анатолий Жеребцов"
+  },
+  "V_shabriri": {
+    "staff_login": "shabriri",
+    "full_name": "Влад Захаренков"
+  },
+  "DmitryZap": {
+    "staff_login": "dmitry-zap",
+    "full_name": "Дмитрий Запорожченко"
+  },
+  "Solodaleks": {
+    "staff_login": "solodaleks",
+    "full_name": "Александр Солодовник"
+  },
+  "meganiksel": {
+    "staff_login": "meganiksel",
+    "full_name": "Никита Селиванов"
+  },
+  "sergiusnick": {
+    "staff_login": "sergiusnick",
+    "full_name": "Сергей Бочкарев"
+  },
+  "ibkmt": {
+    "staff_login": "ibkmt",
+    "full_name": "Юрий Бекметов"
+  },
+  "ChoPosonyOnime": {
+    "staff_login": "yurybabayants",
+    "full_name": "Бабаянц Юрий"
+  },
+  "K_p_bi_c_a": {
+    "staff_login": "rattysed",
+    "full_name": "Алексей Скворцов"
+  },
+  "nob1ex": {
+    "staff_login": "noblex",
+    "full_name": "Алексей Бледнов"
+  },
+  "SlayZar": {
+    "staff_login": "vaskind",
+    "full_name": "Дмитрий Васькин"
+  },
+  "khanbooo": {
+    "staff_login": "sharkosergey",
+    "full_name": "Сергей Шарко"
+  },
+  "berivyalyi": {
+    "staff_login": "truephelle",
+    "full_name": "Труфанов Дмитрий"
+  },
+  "Pokazushnik1": {
+    "staff_login": "karpov-all",
+    "full_name": "Александр Карпов"
+  },
+  "amatyukh": {
+    "staff_login": "amatiukh",
+    "full_name": "Матюх Артур"
+  },
+  "PeppaMom": {
+    "staff_login": "elenanadeina",
+    "full_name": "Елена Надеина"
+  },
+  "Mikhail_Pavloff": {
+    "staff_login": "mikipaw",
+    "full_name": "Михаил Павлов"
+  },
+  "freeman5357": {
+    "staff_login": "denis-kolsi",
+    "full_name": "Денис Крживокольский"
+  },
+  "Freeman5357": {
+    "staff_login": "Denis-kolsi",
+    "full_name": "Денис Крживокольский"
+  },
+  "yarven": {
+    "staff_login": "rodionovrn",
+    "full_name": "Руслан Родионов"
+  },
+  "NDPop": {
+    "staff_login": "andreibpopov",
+    "full_name": "Андрей Попов"
+  },
+  "nicleon15": {
+    "staff_login": "zuevakate",
+    "full_name": "Екатерина Зуева"
+  },
+  "PRArus": {
+    "staff_login": "romperesypkin",
+    "full_name": "Роман Пересыпкин"
+  },
+  "DIONISSSSSS": {
+    "staff_login": "teslenkodenis",
+    "full_name": "Денис Тесленко"
+  },
+  "Arnold34": {
+    "staff_login": "ukms",
+    "full_name": "Михаил Украинский"
+  },
+  "kilidis": {
+    "staff_login": "kilidi",
+    "full_name": "Валера Килиди"
+  },
+  "sokk0l": {
+    "staff_login": "edzhibilov",
+    "full_name": "Эмир Джибилов"
+  },
+  "zhandosayupov": {
+    "staff_login": "zhandosayupov",
+    "full_name": "Zhandos Ayupov"
+  },
+  "R46n4r05": {
+    "staff_login": "danwallgun",
+    "full_name": "Даниил Волгин"
+  },
+  "IvanShugarov": {
+    "staff_login": "ivanshugarov",
+    "full_name": "Иван Шугаров"
+  },
+  "EgorSkr": {
+    "staff_login": "skrypchenko11",
+    "full_name": "Егор Скрыпченко"
+  },
+  "Gone4336": {
+    "staff_login": "tenzink",
+    "full_name": "Константин Тензин"
+  },
+  "Shakiloka1987": {
+    "staff_login": "Tokmakov",
+    "full_name": "Александр Токмаков"
+  },
+  "Arslan4673": {
+    "staff_login": "Avitella",
+    "full_name": "Арслан Урташев"
+  },
+  "Sergineer": {
+    "staff_login": "s-khvostov",
+    "full_name": "Сергей Хвостов"
+  },
+  "ProudAloha": {
+    "staff_login": "parfenova",
+    "full_name": "Светлана Парфенова"
+  },
+  "arthur__s": {
+    "staff_login": "eclecticco",
+    "full_name": "Артур Симонян"
+  },
+  "yistarostin": {
+    "staff_login": "yistarostin",
+    "full_name": "Ярослав Старостин"
+  },
+  "marat1kk": {
+    "staff_login": "marat1kk",
+    "full_name": "Марат Ишимбаев"
+  },
+  "Polivator": {
+    "staff_login": "wery0",
+    "full_name": "Богдан Яндулов"
+  },
+  "parfen01": {
+    "staff_login": "parfen01",
+    "full_name": "Руслан Парфёнов"
+  },
+  "bragin_F": {
+    "staff_login": "bragin-fedor",
+    "full_name": "Брагин Фёдор"
+  },
+  "yamaxim": {
+    "staff_login": "yamaxim",
+    "full_name": "Максим Подгородский"
+  },
+  "Lexasovsky": {
+    "staff_login": "l3xu5",
+    "full_name": "Алексей Петрасюк"
+  },
+  "mar1k63": {
+    "staff_login": "mar1k",
+    "full_name": "Андрей Марков"
+  },
+  "DiHASTRO": {
+    "staff_login": "dihastro-bear",
+    "full_name": "Дмитрий Майстренко"
+  },
+  "adshish": {
+    "staff_login": "adshish",
+    "full_name": "Александр Шишкин"
+  },
+  "BlackBoarder": {
+    "staff_login": "vasilymaths",
+    "full_name": "Василий Волович"
+  },
+  "ArtPetroff": {
+    "staff_login": "artpetroff",
+    "full_name": "Артём Петров"
+  },
+  "nadirbekovnadir": {
+    "staff_login": "nadirbekov",
+    "full_name": "Надир Надирбеков"
+  },
+  "gleb4321": {
+    "staff_login": "gzonis",
+    "full_name": "Глеб Зонис"
+  },
+  "meshok32": {
+    "staff_login": "karchigo032",
+    "full_name": "Михаил Карчиго"
+  },
+  "lebwa82": {
+    "staff_login": "lebwa82",
+    "full_name": "Дмитрий Парфенов"
+  },
+  "sunglases": {
+    "staff_login": "styopkin",
+    "full_name": "Стёпкин Степан"
+  },
+  "sen04sen": {
+    "staff_login": "sen04sen",
+    "full_name": "Арсений Стёпкин"
+  },
+  "Egor_Bondaruk": {
+    "staff_login": "byahor",
+    "full_name": "Егор Бондарук"
+  },
+  "KYKYRYC": {
+    "staff_login": "rusnarziev",
+    "full_name": "Руслан Нарзиев"
+  },
+  "Egorios213": {
+    "staff_login": "egorrr-st",
+    "full_name": "Егор Сташков"
+  },
+  "two_cha": {
+    "staff_login": "twocha",
+    "full_name": "Максим"
+  },
+  "nook0110": {
+    "staff_login": "blokhtin",
+    "full_name": "Никита Блохтин"
+  },
+  "kariel_myrr": {
+    "staff_login": "kirillantonov",
+    "full_name": "Kirill Antonov"
+  },
+  "NativeEdge": {
+    "staff_login": "sashaplygin",
+    "full_name": "Семен Шаплыгин"
+  },
+  "zoufik": {
+    "staff_login": "z-i-rizaev",
+    "full_name": "Зуфар Ризаев"
+  },
+  "CyberWarrior": {
+    "staff_login": "judicator",
+    "full_name": "Ярослав Шумиченко"
+  },
+  "Ri4vrd": {
+    "staff_login": "merzlyakovkg",
+    "full_name": "Кирилл Мерзляков"
+  },
+  "nprofessor": {
+    "staff_login": "tabota",
+    "full_name": "Олег Табота"
+  },
+  "antigorky": {
+    "staff_login": "antigorky",
+    "full_name": "Игорь Ботагов"
+  },
+  "AndreYYReal": {
+    "staff_login": "andreipodch",
+    "full_name": "Андрей Подчищайлов"
+  },
+  "maximkaaa": {
+    "staff_login": "akulinmv",
+    "full_name": "Акулин"
+  },
+  "Thelastink": {
+    "staff_login": "anton-volk",
+    "full_name": "Антон Волков"
+  },
+  "robotic_car": {
+    "staff_login": "luckjanov",
+    "full_name": "Алекс Лукьянов"
+  },
+  "rekrul": {
+    "staff_login": "redkin-r-v",
+    "full_name": "Руслан Редькин"
+  },
+  "alyustin": {
+    "staff_login": "Alyustin",
+    "full_name": "Анастасия Люстина"
+  },
+  "Nikscorp": {
+    "staff_login": "nivoynov",
+    "full_name": "Никита Войнов"
+  },
+  "slon565": {
+    "staff_login": "slon565",
+    "full_name": "Андрей Боревич"
+  },
+  "miyaga_0": {
+    "staff_login": "ollmaz",
+    "full_name": "Олег Мазур"
+  },
+  "taksekoder": {
+    "staff_login": "taksekoder",
+    "full_name": "Сергей Масленников"
+  },
+  "Ishbaev": {
+    "staff_login": "ishbaev777",
+    "full_name": "Ильяс"
+  },
+  "i3cheese": {
+    "staff_login": "dssotnikov",
+    "full_name": "Даниил Сотников"
+  },
+  "arsenicum32": {
+    "staff_login": "arsenicum32",
+    "full_name": "Попов Арсений"
+  },
+  "Artem_Dron": {
+    "staff_login": "artemdron",
+    "full_name": "Артём"
+  },
+  "nikola_web": {
+    "staff_login": "selakovich",
+    "full_name": "Никола Селакович"
+  },
+  "Konstantin_QA": {
+    "staff_login": "kmechik",
+    "full_name": "Константин Мечик"
+  },
+  "user32s": {
+    "staff_login": "kuznetsovs",
+    "full_name": "Сергей Кузнецов"
+  },
+  "lucky1101": {
+    "staff_login": "sidorov1101",
+    "full_name": "Андрей"
+  },
+  "KlarCorall": {
+    "staff_login": "klarcorall",
+    "full_name": "Александр Поддувалкин"
+  },
+  "KlarCoral": {
+    "staff_login": "klarcorall",
+    "full_name": "Александр Поддувалкин"
+  },
+  "osiern": {
+    "staff_login": "ivankhmelev",
+    "full_name": "Иван Хмелев"
+  },
+  "xxldoctor": {
+    "staff_login": "xxldoctor",
+    "full_name": "Кирилл Хромов"
+  },
+  "Igor_Posikera": {
+    "staff_login": "iposikera",
+    "full_name": "IGOR POSIKERA"
+  },
+  "mr_obama": {
+    "staff_login": "labeauserge",
+    "full_name": "Илья Гришин"
+  },
+  "FortinKing13": {
+    "staff_login": "nikitafortin",
+    "full_name": "Никита Горбачев"
+  },
+  "Misterleag": {
+    "staff_login": "misterleag",
+    "full_name": "Максим Коновалов"
+  },
+  "nara": {
+    "staff_login": "narakarimova",
+    "full_name": "Каримова Гюльнара"
+  },
+  "andreyyfrolov": {
+    "staff_login": "frolovandrei",
+    "full_name": "Андрей Фролов"
+  },
+  "Meirit13": {
+    "staff_login": "nadisemmi",
+    "full_name": "Надежда Семенова"
+  },
+  "Fedorov_Boris": {
+    "staff_login": "sun1x337",
+    "full_name": "Борис Федоров"
+  },
+  "normolidze": {
+    "staff_login": "bazh-vladimir",
+    "full_name": "Владимир Бажанов"
+  },
+  "Gasper7777": {
+    "staff_login": "kolmogorovl",
+    "full_name": "Арсений Колмогоров"
+  },
+  "timoshenkobog": {
+    "staff_login": "timoshenkobog",
+    "full_name": "Богдан Тимошенко"
+  },
+  "astaff39": {
+    "staff_login": "tastaffev",
+    "full_name": "Тарас Астафьев"
+  },
+  "alinatimir": {
+    "staff_login": "alinatimir",
+    "full_name": "Алина Тимиргалеева"
+  },
+  "Leysun12": {
+    "staff_login": "minley-td",
+    "full_name": "Лейсан Мингалеева"
+  },
+  "JorabekSayfiddinov": {
+    "staff_login": "jorabek1009",
+    "full_name": "Jorabek Sayfiddinov"
+  },
+  "orst3ed": {
+    "staff_login": "orst3ed",
+    "full_name": "Тимофей Кушнеревич"
+  },
+  "seniffa": {
+    "staff_login": "seniffa",
+    "full_name": "анастасия душечкина"
+  },
+  "ZiZa": {
+    "staff_login": "azizavizov",
+    "full_name": "Азиз Авизов"
+  },
+  "qwedimon": {
+    "staff_login": "dimennoi",
+    "full_name": "Дмитрий Именной"
+  },
+  "Randb007": {
+    "staff_login": "dima-randb",
+    "full_name": "Дмитрий Игнатьев"
+  },
+  "Charon69": {
+    "staff_login": "denisyuk819",
+    "full_name": "Илья Денисюк"
+  },
+  "BigSelskiyBoss": {
+    "staff_login": "nikitaglad",
+    "full_name": "Никита Ашихмин"
+  },
+  "justxaki": {
+    "staff_login": "redio",
+    "full_name": "Игорь Редин"
+  },
+  "Dekoxdxd": {
+    "staff_login": "dekoxd17",
+    "full_name": "Александр Деко"
+  },
+  "shikari1703": {
+    "staff_login": "dyachenko1703",
+    "full_name": "Дарья Дьяченко"
+  },
+  "dofensmirtzz": {
+    "staff_login": "dofensmirtzz",
+    "full_name": "Тимофей Никитюк"
+  },
+  "madeinheaven19": {
+    "staff_login": "madeinheaven",
+    "full_name": "Летяго Глеб"
+  },
+  "LilFrudel": {
+    "staff_login": "egori42014",
+    "full_name": "Егор Монич"
+  },
+  "cblban": {
+    "staff_login": "cblban",
+    "full_name": "Константин Шило"
+  },
+  "ShilovaM": {
+    "staff_login": "shilovamarie",
+    "full_name": "Мария Шилова"
+  },
+  "Alderonzzzo": {
+    "staff_login": "borisenkoegr",
+    "full_name": "Егор Борисенко"
+  },
+  "P_R_O_C_Y_O_N": {
+    "staff_login": "ivanovskiyura",
+    "full_name": "Юрий Ивановский"
+  },
+  "vexmythoclast": {
+    "staff_login": "vexmythoclast",
+    "full_name": "Антон Маслов"
+  },
+  "JonnyMR": {
+    "staff_login": "jahongirmurod",
+    "full_name": "Джахангир Мурадов"
+  },
+  "Hell_Kitten": {
+    "staff_login": "nik-ostapchuk",
+    "full_name": "Николай Остапчук"
+  },
+  "mdefo63": {
+    "staff_login": "mdefo63",
+    "full_name": "Ярослав Малыхин"
+  },
+  "SaanjarAbdullaev": {
+    "staff_login": "sanjar9977",
+    "full_name": "Sanjar Abdullayev"
+  },
+  "SanjarAbdullaev": {
+    "staff_login": "sanjar9977",
+    "full_name": "Sanjar Abdullayev"
+  },
+  "vlad1m1rsp1cy": {
+    "staff_login": "vlad1m1rsp1cy",
+    "full_name": "Владимир Бабаджанов"
+  },
+  "shindik": {
+    "staff_login": "shindisenshi",
+    "full_name": "Александр Елисеев"
+  },
+  "adessito": {
+    "staff_login": "adess",
+    "full_name": "Алексей Есин"
+  },
+  "qwerbvdfvx": {
+    "staff_login": "ИринаПожидаеваir-pozhidaeva",
+    "full_name": "Ирина Пожидаева"
+  },
+  "irina_pozh": {
+    "staff_login": "ir-pozhidaeva",
+    "full_name": "Ирина Пожидаева"
+  },
+  "ЕлизаветаДороганьdorogan": {
+    "staff_login": "ЕлизаветаДороганьdorogan",
+    "full_name": "Елизавета Дорогань"
+  },
+  "revelationcat": {
+    "staff_login": "gallyamovroma",
+    "full_name": "Рома Галлямов"
+  },
+  "Evklid1317": {
+    "staff_login": "tewbo",
+    "full_name": "Богдан Городнов"
+  },
+  "Skazka_ex09": {
+    "staff_login": "impalam-ext",
+    "full_name": "Игорь Паламарчук"
+  },
+  "Dioroki08": {
+    "staff_login": "Dioroki08",
+    "full_name": "Даниил Васильев"
+  },
+  "tati_0812": {
+    "staff_login": "tkurilchik",
+    "full_name": "Татьяна Курильчик"
+  },
+  "muhammads": {
+    "staff_login": "muhammads",
+    "full_name": "Muhammad Sharjeel Ghaffar"
+  },
+  "gonnadieofcringe": {
+    "staff_login": "srmarkov",
+    "full_name": "Марков Степан"
+  },
+  "890530400696": {
+    "staff_login": "890530400696",
+    "full_name": "Назик Сарсенбинова"
+  },
+  "ERR-kr-konst": {
+    "staff_login": "kr-konst",
+    "full_name": "Константин Крылов"
+  },
+  "Baza0707": {
+    "staff_login": "besaevaaza",
+    "full_name": "Аза Бесаева"
+  },
+  "Rakhim27": {
+    "staff_login": "Rakhim27",
+    "full_name": "Rakhim Eshmuratov"
+  },
+  "R_U_I_N_A": {
+    "staff_login": "dani4sokol",
+    "full_name": "Daniil Sakal"
+  },
+  "AvAzimov": {
+    "staff_login": "azimov454",
+    "full_name": "Авазбек Азимов"
+  },
+  "niastsiukyuri": {
+    "staff_login": "niastsiukyuri",
+    "full_name": "Нестюк Ю.Н."
+  },
+  "baha369": {
+    "staff_login": "baha369",
+    "full_name": "Бахшибекоа Гаджиага"
+  },
+  "ananastasiadi": {
+    "staff_login": "ananastasiadi",
+    "full_name": "Анастасия Чурилова"
+  },
+  "sky167": {
+    "staff_login": "sky167",
+    "full_name": "Денис Гусенцов"
+  },
+  "Abubakir1Bakhitovich": {
+    "staff_login": "bakirbakhitov",
+    "full_name": "Абубакир Нуратдинов"
+  },
+  "TheTreator": {
+    "staff_login": "adesham",
+    "full_name": "Даниил Андреев"
+  },
+  "AIDSDD": {
+    "staff_login": "aidsdd",
+    "full_name": "Илья Анферов"
+  },
+  "bekzodmg": {
+    "staff_login": "bekzodmg-58",
+    "full_name": "Bekzod Rasulov"
+  },
+  "MikhailShishkin": {
+    "staff_login": "shishkinmisha",
+    "full_name": "Михаил Шишкин"
+  },
+  "malchik12": {
+    "staff_login": "mantic12",
+    "full_name": "Владимир Кузнецов"
+  },
+  "VladArakelov": {
+    "staff_login": "vlad-arakelov",
+    "full_name": "Владислав Аракелов"
+  },
+  "IvanDyachenko": {
+    "staff_login": "ivandyach",
+    "full_name": "Иван Дьяченко"
+  },
+  "Sneedas": {
+    "staff_login": "eventhorizon",
+    "full_name": "Коновалов Марк"
+  },
+  "NtheP": {
+    "staff_login": "bartashruslan",
+    "full_name": "Руслан Бартош"
+  },
+  "Ras1mka": {
+    "staff_login": "ras1mka",
+    "full_name": "Миначев"
+  },
+  "n1krel": {
+    "staff_login": "agentgabena",
+    "full_name": "Никита Котельников"
+  },
+  "Knoxvilleroudd": {
+    "staff_login": "knoxvilleroud",
+    "full_name": "Николай Селиверстов"
+  },
+  "vitaly1144": {
+    "staff_login": "Ova1144",
+    "full_name": "Овчинников Виталий"
+  },
+  "montykai": {
+    "staff_login": "zyakovlev",
+    "full_name": "Захар Яковлев"
+  },
+  "PojiloiChakChak": {
+    "staff_login": "lyaminartyom",
+    "full_name": "Артём Лямин"
+  },
+  "gigachield": {
+    "staff_login": "gigachield",
+    "full_name": "Александр Алексеев"
+  },
+  "AdrenaLime_e": {
+    "staff_login": "bozhenkogle",
+    "full_name": "Глеб Боженко"
+  },
+  "violetopropan": {
+    "staff_login": "violetopropan",
+    "full_name": "Никита Торунов"
+  },
+  "maria_Anikelll": {
+    "staff_login": "mariazaz",
+    "full_name": "Мария Алябьева"
+  },
+  "lexeyo": {
+    "staff_login": "lexeyo",
+    "full_name": "Алексей Остапенко"
+  },
+  "Kristina_31rus": {
+    "staff_login": "kristivlasova",
+    "full_name": "Власова Кристина"
+  },
+  "svzo": {
+    "staff_login": "svzolotaryova",
+    "full_name": "Золотарёва Светлана"
+  },
+  "kostyayatsok": {
+    "staff_login": "КонстантинЕленикkostyayatsok",
+    "full_name": "Константин Еленик"
+  },
+  "MaX80808": {
+    "staff_login": "vaxob-sa",
+    "full_name": "Саттаров Абдулвахоб"
+  },
+  "Trisha-yndx": {
+    "staff_login": "pustovalova47",
+    "full_name": "Татьяна Пустовалова"
+  },
+  "kentkk2312": {
+    "staff_login": "glazed_cheese_day",
+    "full_name": "Макс Коржиков"
+  },
+  "rmukha": {
+    "staff_login": "ruslanmukha",
+    "full_name": "Руслан Мухаметдинов"
+  },
+  "Semenant": {
+    "staff_login": "asemenyuta",
+    "full_name": "Антон Семенюта"
+  },
+  "slovenberg": {
+    "staff_login": "slovenberg",
+    "full_name": "Максим Словеснов"
+  },
+  "Dorubeebu": {
+    "staff_login": "dorutengu",
+    "full_name": "Тимур Шарифулин"
+  },
+  "ilivanov90": {
+    "staff_login": "ilivanov90",
+    "full_name": "Иванов"
+  },
+  "NotImplemented": {
+    "staff_login": "kasperovich",
+    "full_name": "михаил касперович"
+  },
+  "Mubinov": {
+    "staff_login": "mzhangir",
+    "full_name": "Мубинов Жангир"
+  },
+  "VlasovUfa": {
+    "staff_login": "qqqzZaaa1",
+    "full_name": "Власов Илья"
+  },
+  "pyth0n_3003": {
+    "staff_login": "ajdyngalievb",
+    "full_name": "Бекзад Айдынгалиев"
+  },
+  "ArmaLoona": {
+    "staff_login": "armaloona",
+    "full_name": "Анна Нициевская"
+  },
+  "akoyl": {
+    "staff_login": "lyoka",
+    "full_name": "Олег Меньков"
+  },
+  "AnastasiaLyustina": {
+    "staff_login": "alyustin",
+    "full_name": "Анастасия Люстина"
+  },
+  "muah_zhannaa": {
+    "staff_login": "muah_zhannaa",
+    "full_name": "Жанна Пантюхина"
+  },
+  "GHz30": {
+    "staff_login": "khilazhev-ghz",
+    "full_name": "Кирилл Хилажев"
+  },
+  "salferpro": {
+    "staff_login": "mxikmatov",
+    "full_name": "Мухаммаджон Хикматов"
+  },
+  "deandkmn": {
+    "staff_login": "diamenova",
+    "full_name": "Дина Аменова"
+  },
+  "Znowball": {
+    "staff_login": "fedyuksergey",
+    "full_name": "Сергей Федюк"
+  },
+  "dimani11": {
+    "staff_login": "d-y-ivanov",
+    "full_name": "Иванов Дмитрий"
+  },
+  "game_over26": {
+    "staff_login": "egorovpavel26",
+    "full_name": "Павел Егоров"
+  },
+  "Snagry": {
+    "staff_login": "snagrus",
+    "full_name": "Август Симаков"
+  },
+  "052619107": {
+    "staff_login": "052619107",
+    "full_name": "Назым Сарсенбинова"
+  },
+  "Irakli_R": {
+    "staff_login": "Rocky",
+    "full_name": "Ираклий Рехвиашвили"
+  },
+  "Tipich": {
+    "staff_login": "antipov8alex",
+    "full_name": "Александр Антипов"
+  },
+  "Moravskii": {
+    "staff_login": "vasilevvandre",
+    "full_name": "Андрей Васильев"
+  },
+  "Нет": {
+    "staff_login": "irinamelnik55",
+    "full_name": "Ирина Мельник"
+  },
+  "Irina_M-V_55": {
+    "staff_login": "irinamelnik55",
+    "full_name": "Ирина Мельник"
+  },
+  "XIIIWuduIIIX": {
+    "staff_login": "mazkaegor",
+    "full_name": "Мазка Егор"
+  },
+  "Sv9ichennik": {
+    "staff_login": "sv9ichennik",
+    "full_name": "Илья Третьяков"
+  },
+  "hramogrib": {
+    "staff_login": "hramogrib",
+    "full_name": "храмова ольга"
+  },
+  "de_ville7": {
+    "staff_login": "velginadiana",
+    "full_name": "Диана Вельгина"
+  },
+  "wondergg99": {
+    "staff_login": "dadaxonovaziz",
+    "full_name": "Мухаммадазиз Дадахонов"
+  },
+  "i-vpe": {
+    "staff_login": "i-vpe",
+    "full_name": "Павел Воронов"
+  },
+  "z4z4za": {
+    "staff_login": "chemodats",
+    "full_name": "Татьяна Чемоданова"
+  },
+  "mexrojbekxamidjanovgmail.com": {
+    "staff_login": "mexrojbekx",
+    "full_name": "Хомиджонов Мехрожбек"
+  },
+  "misterikl": {
+    "staff_login": "timuryanglyae",
+    "full_name": "Тимур Янгляев"
+  },
+  "KatyaMak": {
+    "staff_login": "e-v-poroshina",
+    "full_name": "Екатерина Порошина"
+  },
+  "relonger": {
+    "staff_login": "usikov",
+    "full_name": "Александр Усиков"
+  },
+  "imeagle213": {
+    "staff_login": "imeagle",
+    "full_name": "Никита Курноскин"
+  },
+  "asix_one": {
+    "staff_login": "asixdi",
+    "full_name": "Аслан Дидаев"
+  },
+  "beirigos": {
+    "staff_login": "kub999",
+    "full_name": "Денис Тонкошкуров"
+  },
+  "andreydem42": {
+    "staff_login": "andrejde",
+    "full_name": "Андрей Дементьев"
+  },
+  "wesarone": {
+    "staff_login": "egorovmatvey",
+    "full_name": "Егоров Матвей"
+  },
+  "DaniilChernovv": {
+    "staff_login": "daniilchernov",
+    "full_name": "Даниил Чернов"
+  },
+  "morpex1328": {
+    "staff_login": "mordex1328",
+    "full_name": "Иван Крашенинников"
+  },
+  "MrKakTyZ": {
+    "staff_login": "MrKakTyZ",
+    "full_name": "Иван Новицкий"
+  },
+  "anvarovs": {
+    "staff_login": "anvarovs03",
+    "full_name": "Анваров Самандар"
+  },
+  "Po1kaD0t": {
+    "staff_login": "galabala90",
+    "full_name": "Данила Галабала"
+  },
+  "chirchik": {
+    "staff_login": "chirchiq",
+    "full_name": "Вакилов Рустам"
+  },
+  "rustam_24": {
+    "staff_login": "chirchiq",
+    "full_name": "Вакилов Рустам"
+  },
+  "drewzzzz": {
+    "staff_login": "drewzz",
+    "full_name": "Андрей Михеев"
+  },
+  "victoria-dei": {
+    "staff_login": "victoria-dei",
+    "full_name": "Виктория Тесёлкина"
+  },
+  "Utakata_124": {
+    "staff_login": "vlad-zharkov",
+    "full_name": "Владислав Жарков"
+  },
+  "andreyvasilevv": {
+    "staff_login": "Milana10112011-2",
+    "full_name": "Андрей Васильев"
+  },
+  "vasilevvandre": {
+    "staff_login": "Milana10112011-2",
+    "full_name": "Андрей Васильев"
+  },
+  "Def_joint": {
+    "staff_login": "ilivanov90",
+    "full_name": "Илья ИВанов"
+  },
+  "Cur0k": {
+    "staff_login": "cur-0k",
+    "full_name": "Алексей Меньшенин"
+  },
+  "Mikonchik": {
+    "staff_login": "elysiumof",
+    "full_name": "Дмитрий Фалалеев"
+  },
+  "ParisAI": {
+    "staff_login": "aidargalim",
+    "full_name": "Айдар Галимуллин"
+  },
+  "Nop": {
+    "staff_login": "zakhil",
+    "full_name": "Захаров Илья"
+  },
+  "Nopperapon": {
+    "staff_login": "zakhil",
+    "full_name": "Захаров Илья"
+  },
+  "ReginaSaidalkhanova": {
+    "staff_login": "reginarem",
+    "full_name": "Сайдалханова Регина Исаевна"
+  },
+  "nurlan1999": {
+    "staff_login": "nurlan1999",
+    "full_name": "Нурлан Жусип"
+  },
+  "ferrumbasso": {
+    "staff_login": "ferrumbasso",
+    "full_name": "Александр Ермоленко"
+  },
+  "R_Klose": {
+    "staff_login": "rayklose",
+    "full_name": "Клюкин Андрей"
+  },
+  "DeadDeity": {
+    "staff_login": "i-vernigora",
+    "full_name": "Илья Вернигора"
+  },
+  "farforfate": {
+    "staff_login": "farforfate",
+    "full_name": "Валерия Чигвинцева"
+  },
+  "dinis02": {
+    "staff_login": "dinis02",
+    "full_name": "Динис Ибатуллин"
+  },
+  "DeadY99": {
+    "staff_login": "yaroslavgd",
+    "full_name": "ЯРОСЛАВ ГЛАДКИХ"
+  },
+  "AqChrome": {
+    "staff_login": "aqchrome",
+    "full_name": "Сергей Ёлкин"
+  },
+  "Tsynovkin": {
+    "staff_login": "gtsynovkin",
+    "full_name": "Герман Цыновкин"
+  },
+  "kinzhibai": {
+    "staff_login": "erlankinzh",
+    "full_name": "Ерлан Кинжебаев"
+  },
+  "kmshvab": {
+    "staff_login": "kmshvab",
+    "full_name": "Кристина Шваб"
+  },
+  "Grim_Reaper": {
+    "staff_login": "aivar-yandexужедесятыйразпишугдепарольнавход",
+    "full_name": "Айвар Изтелеуов"
+  },
+  "Shoggothy_Thinktank": {
+    "staff_login": "antoinesh",
+    "full_name": "Антон Шатров"
+  },
+  "andrew_shubin": {
+    "staff_login": "andrewshubin",
+    "full_name": "Андрей Шубин"
+  },
+  "Pegrin": {
+    "staff_login": "wtiger",
+    "full_name": "Марат Хайрутдинов"
+  },
+  "Savin_Danil": {
+    "staff_login": "savindanil",
+    "full_name": "Данил Савин"
+  },
+  "Zooomzyak": {
+    "staff_login": "zooomzyak",
+    "full_name": "Никитин Артем"
+  },
+  "Hy_u_zachem": {
+    "staff_login": "sankovichzak",
+    "full_name": "Захар Санкович"
+  },
+  "NikolayErmolin": {
+    "staff_login": "nikola-erm",
+    "full_name": "Николай Ермолин"
+  },
+  "Makssk95": {
+    "staff_login": "skobeevmaksim",
+    "full_name": "Максим Скобеев"
+  },
+  "timertllina": {
+    "staff_login": "timertllina",
+    "full_name": "Эллина Тимершаяхова"
+  },
+  "normetov": {
+    "staff_login": "bekhzod",
+    "full_name": "Бекзод"
+  },
+  "Ozavorotniaia": {
+    "staff_login": "ozavorotniaia",
+    "full_name": "Заворотняя Оксана"
+  },
+  "ivantaranets": {
+    "staff_login": "ivantaranets",
+    "full_name": "Иван Таранец"
+  },
+  "tony-prots": {
+    "staff_login": "tony-prots",
+    "full_name": "Антон Проценко"
+  },
+  "icuken23": {
+    "staff_login": "sempav",
+    "full_name": "Семашко Павел"
+  },
+  "niixon": {
+    "staff_login": "determinant",
+    "full_name": "Андрей Макеев"
+  },
+  "deanMiller54": {
+    "staff_login": "deangalimov",
+    "full_name": "Галимов"
+  },
+  "Oleg_Karyakin90": {
+    "staff_login": "o-o-karyakin",
+    "full_name": "Олег Карякин"
+  },
+  "k0zah": {
+    "staff_login": "sk0zah",
+    "full_name": "Никита Спирин"
+  },
+  "Moldovan1124": {
+    "staff_login": "alex1124",
+    "full_name": "Алексей Курчаков"
+  },
+  "iarodionov": {
+    "staff_login": "iarodionov",
+    "full_name": "Илья Родионов"
+  },
+  "Hukutoc296": {
+    "staff_login": "ruslanbokohod",
+    "full_name": "Руслан Бокоход"
+  },
+  "Tupo-DAUN": {
+    "staff_login": "primepskov",
+    "full_name": "Роман Примеров"
+  },
+  "Maria911": {
+    "staff_login": "mariashvets5",
+    "full_name": "Швец"
+  },
+  "beregt": {
+    "staff_login": "anberezhnoi",
+    "full_name": "Анатолий Бережной"
+  },
+  "Katya6457": {
+    "staff_login": "katya6457",
+    "full_name": "Екатерина Галкина"
+  },
+  "vasilevp": {
+    "staff_login": "pavelvasilev",
+    "full_name": "Павел Васильев"
+  },
+  "Марина": {
+    "staff_login": "corso89",
+    "full_name": "Иванова"
+  },
+  "corso89": {
+    "staff_login": "corso89",
+    "full_name": "Иванова"
+  },
+  "Нету": {
+    "staff_login": "styleofartist",
+    "full_name": "Липарит (неважно)"
+  },
+  "glahiator": {
+    "staff_login": "rasul-glashev",
+    "full_name": "Расул Глашев"
+  },
+  "CosXam": {
+    "staff_login": "okvrun",
+    "full_name": "Константин Овчинников"
+  },
+  "Billysher": {
+    "staff_login": "Billysher771",
+    "full_name": "Иван Беляев"
+  },
+  "Dixlofoz": {
+    "staff_login": "anpvlov",
+    "full_name": "Андрей Павлов"
+  },
+  "aha": {
+    "staff_login": "haritonov-a",
+    "full_name": "Андрей Харитонов"
+  },
+  "haritonov-a": {
+    "staff_login": "haritonov-a",
+    "full_name": "Андрей Харитонов"
+  },
+  "p1lot123": {
+    "staff_login": "vasyastepanov",
+    "full_name": "Василий Степанов"
+  },
+  "Sangvinium": {
+    "staff_login": "n-golubev-gol",
+    "full_name": "Николай Голубев"
+  },
+  "moath_alali_9494": {
+    "staff_login": "moath-alali",
+    "full_name": "Моаз Аль Али"
+  },
+  "codehun7er": {
+    "staff_login": "codehun7er",
+    "full_name": "Турал Надиров"
+  },
+  "LuckyFirst1": {
+    "staff_login": "luckyfirst70",
+    "full_name": "Александр Мондраков"
+  },
+  "Valiant05": {
+    "staff_login": "svd05",
+    "full_name": "Тимур Меджидов"
+  },
+  "kinsakurai": {
+    "staff_login": "kinsakurai",
+    "full_name": "Владислав Долгих"
+  },
+  "Sacr1ficer": {
+    "staff_login": "cloexec",
+    "full_name": "Дубинин Даниил"
+  },
+  "densmit": {
+    "staff_login": "kusartvas",
+    "full_name": "Артём Кушенков"
+  },
+  "L1mple1": {
+    "staff_login": "lure-ilya",
+    "full_name": "Илья Лурье"
+  },
+  "VpA2Man": {
+    "staff_login": "vpatmn",
+    "full_name": "Павел Вышегородсих"
+  },
+  "vershsud": {
+    "staff_login": "zondberg",
+    "full_name": "Зондберг Даниил"
+  },
+  "Darklordsss": {
+    "staff_login": "liparit",
+    "full_name": "Геннадий"
+  },
+  "shvabkm": {
+    "staff_login": "shvabkm",
+    "full_name": "Кристина Шваб"
+  },
+  "katya6457": {
+    "staff_login": "katya6457",
+    "full_name": "Екатерина Галкина"
+  },
+  "sanseikidan": {
+    "staff_login": "maiorovvlad",
+    "full_name": "Майоров владимир"
+  },
+  "vladazhirnova": {
+    "staff_login": "vladazhirnova",
+    "full_name": "Жирнова Влада"
+  },
+  "Zjuja": {
+    "staff_login": "panovegor",
+    "full_name": "Егор Панов"
+  },
+  "hatshess": {
+    "staff_login": "hatshess09",
+    "full_name": "Анастасия Богословская"
+  },
+  "wolv199919": {
+    "staff_login": "wolv199919",
+    "full_name": "Гризоглазов Александр"
+  },
+  "httpst.medimisio01": {
+    "staff_login": "dimisio1",
+    "full_name": "Дмитрий Мироненко"
+  },
+  "dimisio": {
+    "staff_login": "dimisio1",
+    "full_name": "Дмитрий Мироненко"
+  },
+  "Cpi260": {
+    "staff_login": "ivarzmanowski",
+    "full_name": "Иван Змановский"
+  },
+  "zkanon": {
+    "staff_login": "kanon",
+    "full_name": "Богданов Кирилл"
+  },
+  "atanapurple": {
+    "staff_login": "atanapurple",
+    "full_name": "Ян Рейманн"
+  },
+  "islam5357": {
+    "staff_login": "islam5357",
+    "full_name": "Islam Pardabayev"
+  },
+  "KolyaAndreev": {
+    "staff_login": "pickmegirl",
+    "full_name": "Никита Аполлонов"
+  },
+  "MrSworm": {
+    "staff_login": "a-aakimov2",
+    "full_name": "Альберт Акимов"
+  },
+  "kytiflek": {
+    "staff_login": "kytiflessles",
+    "full_name": "Диана Шигапова"
+  },
+  "Gukasik": {
+    "staff_login": "gtcarukian",
+    "full_name": "Гукас Царукян"
+  },
+  "RTsvet": {
+    "staff_login": "tsvroman",
+    "full_name": "Роман Цветаев"
+  },
+  "Cherna9_Audi_o888oo": {
+    "staff_login": "Novruzov-evg",
+    "full_name": "Евгений Новрузов"
+  },
+  "Vagiz_Daudov": {
+    "staff_login": "kakashi",
+    "full_name": "Вагиз Даудов"
+  },
+  "cosmonavt88": {
+    "staff_login": "avrazin",
+    "full_name": "Разин Алексей"
+  },
+  "lutfilloabdukhamidov": {
+    "staff_login": "lutfillo",
+    "full_name": "Лутфилло Абдухамидов"
+  },
+  "Freddy135": {
+    "staff_login": "timurzhang",
+    "full_name": "Тимур Жангалиев"
+  },
+  "kost9shalaev": {
+    "staff_login": "kost9shalaev",
+    "full_name": "Константин Шалаев"
+  },
+  "Cheesy11": {
+    "staff_login": "gershun",
+    "full_name": "Дмитрий Гершун"
+  },
+  "mrkimster": {
+    "staff_login": "sergevkim",
+    "full_name": "Сергей Ким"
+  },
+  "Booorobooro": {
+    "staff_login": "leonsasha",
+    "full_name": "Александра Разина"
+  },
+  "VeseliyBegemot": {
+    "staff_login": "n-yashin",
+    "full_name": "Николай Яшин"
+  },
+  "katya139": {
+    "staff_login": "katya139",
+    "full_name": "Екатерина Горбунова"
+  },
+  "iren1983": {
+    "staff_login": "iren1983",
+    "full_name": "Ирина Горбунова"
+  },
+  "YaKiraM": {
+    "staff_login": "mallardd",
+    "full_name": "Aleksey Malkov"
+  },
+  "aramais655": {
+    "staff_login": "aramais655",
+    "full_name": "Арамаис Гулинян"
+  },
+  "katerinakaterina0303": {
+    "staff_login": "katya139",
+    "full_name": "Екатерина Горбунова"
+  },
+  "ElisFrog": {
+    "staff_login": "frogelis",
+    "full_name": "Элис Фрог"
+  },
+  "romajansa": {
+    "staff_login": "rsamoilov10",
+    "full_name": "Роман Самойлов"
+  },
+  "Uradooo": {
+    "staff_login": "vlovepopov",
+    "full_name": "Владислав Попов"
+  },
+  "Spechnaz200": {
+    "staff_login": "ermakovartem",
+    "full_name": "Ермаков Артем"
+  },
+  "Oksanavladimirrovna": {
+    "staff_login": "jrcfyf",
+    "full_name": "Оксана Щетнева"
+  },
+  "sanestFUstudent": {
+    "staff_login": "mishatron",
+    "full_name": "Michael Romanov"
+  },
+  "artyom448": {
+    "staff_login": "artyom448",
+    "full_name": "Артём Фитисов"
+  },
+  "IrinaBrk": {
+    "staff_login": "irynabruyok",
+    "full_name": "Ирина Бруёк"
+  },
+  "rodiokate": {
+    "staff_login": "rodiokate",
+    "full_name": "Рина Родионова"
+  },
+  "vszholobov": {
+    "staff_login": "vszholobov",
+    "full_name": "Всеволод Жолобов"
+  },
+  "yomi": {
+    "staff_login": "yomijon17",
+    "full_name": "Муроджон Ёкубов"
+  },
+  "vasbur": {
+    "staff_login": "vasbur",
+    "full_name": "Бурнин Василий"
+  },
+  "JadenMorris": {
+    "staff_login": "hikevoskanian",
+    "full_name": "Айк Восканян"
+  },
+  "Gorelkison": {
+    "staff_login": "pogoreltsev-a",
+    "full_name": "Александр Погорельцев"
+  },
+  "Muckdir": {
+    "staff_login": "Muckdir",
+    "full_name": "Донат Горохов"
+  },
+  "Drakoper": {
+    "staff_login": "drakoper",
+    "full_name": "Тимофей Амелин"
+  },
+  "annushkasen": {
+    "staff_login": "annasenyurina",
+    "full_name": "Анна Сенюрина"
+  },
+  "тест": {
+    "staff_login": "тест",
+    "full_name": "тест"
+  },
+  "tzrs": {
+    "staff_login": "pinchuk-work",
+    "full_name": "Александр Пинчук"
+  },
+  "Vaneshik": {
+    "staff_login": "vnshk",
+    "full_name": "Максим Чусовлянов"
+  },
+  "Leonid9701": {
+    "staff_login": "leosolomatov",
+    "full_name": "Леонид Соломатов"
+  },
+  "kolzuk": {
+    "staff_login": "kolzuk",
+    "full_name": "Айтал Багардынов"
+  },
+  "peterkrotov": {
+    "staff_login": "peter40127",
+    "full_name": "Пётр Кротов"
+  },
+  "Kopa0719": {
+    "staff_login": "prokopovnv",
+    "full_name": "Прокопов Никита"
+  },
+  "stknazev": {
+    "staff_login": "stepan-k",
+    "full_name": "Степан Костюхин"
+  },
+  "sert34": {
+    "staff_login": "sergeytsaplin",
+    "full_name": "Сергей Цаплин"
+  },
+  "karphub": {
+    "staff_login": "eukarpovich",
+    "full_name": "Евгений Карпович"
+  },
+  "ANitsievskaya": {
+    "staff_login": "armaloona",
+    "full_name": "Анна Нициевская"
+  },
+  "Jeeezzy": {
+    "staff_login": "jeeez",
+    "full_name": "Игорь Ведерников"
+  },
+  "srednyak34": {
+    "staff_login": "d-o-baranets",
+    "full_name": "Дмитрий Баранец"
+  },
+  "simplykhalil": {
+    "staff_login": "khalilonline",
+    "full_name": "Халиль Шараф"
+  },
+  "MihaelVerdelio": {
+    "staff_login": "mihaelverde",
+    "full_name": "Лыков Михаил"
+  },
+  "GodOfDota2": {
+    "staff_login": "moahim",
+    "full_name": "Иван Левицкий"
+  },
+  "muratom42": {
+    "staff_login": "muratom42",
+    "full_name": "Муратов"
+  },
+  "DrunkDrowningInRiver": {
+    "staff_login": "MrNykterstein",
+    "full_name": "Егор Анисевич"
+  },
+  "vasbur79": {
+    "staff_login": "vasbur",
+    "full_name": "Василий Бурнин"
+  },
+  "kecheshir": {
+    "staff_login": "kecheshir",
+    "full_name": "Егор Петров"
+  },
+  "kvikkifreakki": {
+    "staff_login": "viktoriiayand",
+    "full_name": "ви"
+  },
+  "EKSONess": {
+    "staff_login": "eksone",
+    "full_name": "Александр Герасименко"
+  },
+  "kama_97": {
+    "staff_login": "gainutdinov97",
+    "full_name": "Камиль Гайнутдинов"
+  },
+  "LuckyJoni": {
+    "staff_login": "jisomiddinov",
+    "full_name": "Жонибек Исомиддинов"
+  },
+  "ara_sim": {
+    "staff_login": "simonianara",
+    "full_name": "Ара Симонян"
+  },
+  "RazeWall": {
+    "staff_login": "RazeWall",
+    "full_name": "Никита Астанин"
+  },
+  "alexander_zotov": {
+    "staff_login": "zotov-biz",
+    "full_name": "Зотов"
+  },
+  "Smikka": {
+    "staff_login": "nikasmikka",
+    "full_name": "Вероника Смирнова"
+  },
+  "EHOTbi4": {
+    "staff_login": "maksimkask",
+    "full_name": "Максим Сергеев"
+  },
+  "penobulyator": {
+    "staff_login": "onishchuk-d",
+    "full_name": "Дмитрий Онищук"
+  },
+  "VerdeMihael": {
+    "staff_login": "mihaelverde",
+    "full_name": "Лыков Михаил"
+  },
+  "the_amazing_grape": {
+    "staff_login": "thamgr",
+    "full_name": "Василий Виноградов"
+  },
+  "vs-eremin": {
+    "staff_login": "vs-eremin",
+    "full_name": "Вадим Ерёмин"
+  },
+  "qavkour": {
+    "staff_login": "kovalevvvvv",
+    "full_name": "Илья Ковалев"
+  },
+  "HardTack": {
+    "staff_login": "bsaf",
+    "full_name": "Сафин Булат"
+  },
+  "Alexey12356": {
+    "staff_login": "alexy1999",
+    "full_name": "Алексей Абрамов"
+  },
+  "blacktea_cloud": {
+    "staff_login": "blacktea",
+    "full_name": "Николай Константинов"
+  },
+  "Yndxpower": {
+    "staff_login": "bastavasin",
+    "full_name": "Игорь Прядко"
+  },
+  "exist15": {
+    "staff_login": "exist1",
+    "full_name": "Тикунов Андрей"
+  },
+  "ChessPlayer0_0": {
+    "staff_login": "va12silisa",
+    "full_name": "Дмитриева"
+  },
+  "babayodelasabana": {
+    "staff_login": "mihaelverde",
+    "full_name": "Михаил Лыков"
+  },
+  "Chudikov": {
+    "staff_login": "Itdima",
+    "full_name": "Дмитрий Шурдуков"
+  },
+  "chudikov": {
+    "staff_login": "itdima",
+    "full_name": "Дмитрий Шурдуков"
+  },
+  "chessghern": {
+    "staff_login": "stalkerct",
+    "full_name": "Максим Мокин"
+  },
+  "alextokarew": {
+    "staff_login": "atokarew",
+    "full_name": "Александр Токарев"
+  },
+  "andzh1": {
+    "staff_login": "zhizhelev",
+    "full_name": "Андрей Жижелев"
+  },
+  "Bangod": {
+    "staff_login": "bangod",
+    "full_name": "Богдан Крапивин"
+  },
+  "RDale": {
+    "staff_login": "ratdale",
+    "full_name": "Кирилл Кубышин"
+  },
+  "Res7ky": {
+    "staff_login": "xaydarivamir",
+    "full_name": "Амирхон Хайдаров"
+  },
+  "altaz": {
+    "staff_login": "altazar",
+    "full_name": "Андрей Азаров"
+  },
+  "gruuuunt": {
+    "staff_login": "grantantonian",
+    "full_name": "Грант Антонян"
+  },
+  "flopcha": {
+    "staff_login": "flopcha",
+    "full_name": "Эльвина Акбашева"
+  },
+  "N00bK1ller": {
+    "staff_login": "amagdeev",
+    "full_name": "Артур Магдеев"
+  },
+  "ElenaOsipava": {
+    "staff_login": "elenaosipava",
+    "full_name": "Елена Осипова"
+  },
+  "IgorFogu": {
+    "staff_login": "igorfogu",
+    "full_name": "игорь фогу"
+  },
+  "aminought": {
+    "staff_login": "logumanov",
+    "full_name": "Александр Логуманов"
+  },
+  "gigglop": {
+    "staff_login": "ant-v-zaitsev",
+    "full_name": "Антон Зайцев"
+  },
+  "pandavrunde": {
+    "staff_login": "maria-m-v",
+    "full_name": "Мария Важенина"
+  },
+  "Sypoo": {
+    "staff_login": "rustamshamsut",
+    "full_name": "Рустам Шамсутдинов"
+  },
+  "Хайрутдинов": {
+    "staff_login": "wtiger",
+    "full_name": "Марат"
+  },
+  "swveedx": {
+    "staff_login": "sswveedx",
+    "full_name": "Давид Гарифуллин"
+  },
+  "abysseven": {
+    "staff_login": "ilezhankin",
+    "full_name": "Иван Лежанкин"
+  },
+  "Killin88": {
+    "staff_login": "zapasoff",
+    "full_name": "Николай Запасов"
+  },
+  "Zukhriddin789": {
+    "staff_login": "zkh789",
+    "full_name": "Тухтапулатов Зухриддин"
+  },
+  "ntrtgvn": {
+    "staff_login": "a-chernok",
+    "full_name": "Алина Чернокульская"
+  },
+  "slik1977": {
+    "staff_login": "slikyumsh",
+    "full_name": "Dmitrii Evtiukhov"
+  },
+  "snakemonroe": {
+    "staff_login": "snakemonroe",
+    "full_name": "Ростислав Бачурин"
+  },
+  "razewall": {
+    "staff_login": "razewall",
+    "full_name": "Никита Астанин"
+  },
+  "farrux997": {
+    "staff_login": "farrux97",
+    "full_name": "Фаррух Рустамжонов"
+  },
+  "morningstar999": {
+    "staff_login": "aastupin",
+    "full_name": "Андрей Ступин"
+  },
+  "electropaskyda": {
+    "staff_login": "doktor3344",
+    "full_name": "Юдин Георгий"
+  },
+  "Nikitosina3000": {
+    "staff_login": "nikita-krr",
+    "full_name": "Никита Крюченков"
+  },
+  "ZenitDen": {
+    "staff_login": "denisterentev",
+    "full_name": "Денис Терентьев"
+  },
+  "Temukk": {
+    "staff_login": "amgudym",
+    "full_name": "Артём Гудым"
+  },
+  "lublupelmeshkiochen": {
+    "staff_login": "ts-gorodkova",
+    "full_name": "Ольга Городкова"
+  },
+  "loright": {
+    "staff_login": "ialobanov",
+    "full_name": "Игорь Лобанов"
+  },
+  "Corlateanu": {
+    "staff_login": "korlatyanu",
+    "full_name": "Anton Korlatianu"
+  },
+  "corlateanu": {
+    "staff_login": "korlatyanu",
+    "full_name": "Anton Korlatianu"
+  },
+  "a-kusha": {
+    "staff_login": "andkushnir",
+    "full_name": "Кушнир Андрей"
+  },
+  "VEEValeria": {
+    "staff_login": "veevaleria",
+    "full_name": "целяпина валерия"
+  },
+  "Anivila": {
+    "staff_login": "anivila",
+    "full_name": "Александр Карпенков"
+  },
+  "pidorisosat": {
+    "staff_login": "pidorisosat",
+    "full_name": "pidorisosat"
+  },
+  "tikhonave": {
+    "staff_login": "Tikhonave",
+    "full_name": "Тихон Аверкин"
+  },
+  "Arina_27": {
+    "staff_login": "arinadolgova",
+    "full_name": "Арина Долгова"
+  },
+  "makarcho": {
+    "staff_login": "makar-alex",
+    "full_name": "Макар Кудяков"
+  },
+  "mstrpvp": {
+    "staff_login": "nfedorovich",
+    "full_name": "Никита Федорович"
+  },
+  "imwhen": {
+    "staff_login": "imwhen",
+    "full_name": "Алекcей Кулаков"
+  },
+  "melonov": {
+    "staff_login": "m-s-elonov",
+    "full_name": "Максим Елонов"
+  },
+  "vAlermo_72r": {
+    "staff_login": "Abaranov72",
+    "full_name": "Баранов Александр"
+  },
+  "annanusya": {
+    "staff_login": "nusya",
+    "full_name": "Анна Иваненко"
+  },
+  "rolandiskein": {
+    "staff_login": "rolandiskein",
+    "full_name": "Оксана Орешникова"
+  },
+  "mitaraki": {
+    "staff_login": "egorvatlin",
+    "full_name": "Егор Ватлин"
+  },
+  "abror": {
+    "staff_login": "kurvanbayev",
+    "full_name": "Курванбоев Аброр"
+  },
+  "alexeydtd": {
+    "staff_login": "lexprigovorov",
+    "full_name": "Алексей Приговоров"
+  },
+  "Airtamonov": {
+    "staff_login": "i-artamonov",
+    "full_name": "Илья Артамонов"
+  },
+  "Muxammadali12": {
+    "staff_login": "muxammadali12",
+    "full_name": "Хакназаров Мухаммадали"
+  },
+  "elizamehti": {
+    "staff_login": "elizamehti",
+    "full_name": "Элиза Мехтиева"
+  },
+  "AveOthello": {
+    "staff_login": "ulysedysheva",
+    "full_name": "Ульяна Седышева"
+  },
+  "АртурКироян": {
+    "staff_login": "АртурКироян",
+    "full_name": "Артур Кироян"
+  },
+  "shernadi": {
+    "staff_login": "shernadi",
+    "full_name": "Шерстнёва Надежда"
+  },
+  "SherNadi": {
+    "staff_login": "shernadi",
+    "full_name": "Надежда Шерстнёва"
+  },
+  "anastasyakich": {
+    "staff_login": "anastasyakich",
+    "full_name": "Анастасия Кичанова"
+  },
+  "stolenrolls34": {
+    "staff_login": "aksyutin134",
+    "full_name": "Сергей Аксютин"
+  },
+  "TheodoreFPS": {
+    "staff_login": "m-pashkov",
+    "full_name": "Михаил Пашков"
+  },
+  "graf-m": {
+    "staff_login": "graf-m",
+    "full_name": "Антон Мамонов"
+  },
+  "Yarichegg": {
+    "staff_login": "yarikmilik",
+    "full_name": "Ярослав Черныш"
+  },
+  "Nadihappy": {
+    "staff_login": "shernadi",
+    "full_name": "Надежда Шерстнёва"
+  },
+  "machine_solution": {
+    "staff_login": "zaitsevandrey",
+    "full_name": "Андрей Зайцев"
+  },
+  "valim_bokom": {
+    "staff_login": "qitoplu",
+    "full_name": "Петров Вячеслав"
+  },
+  "xeldon": {
+    "staff_login": "xeldon",
+    "full_name": "Злата Ушакова"
+  },
+  "Lydmila": {
+    "staff_login": "kozlova1991",
+    "full_name": "Людмила Козлова"
+  },
+  "Milana-Yasn": {
+    "staff_login": "milanayasna",
+    "full_name": "Ясная"
+  }
+}

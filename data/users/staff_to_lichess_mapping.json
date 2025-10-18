@@ -1,0 +1,2006 @@
+{
+  "mordeth": {
+    "lichess_login": "mordet",
+    "full_name": "Дмитрий Распопов"
+  },
+  "vaneevai": {
+    "lichess_login": "LichiRichiRa",
+    "full_name": "Ванеев Андрей"
+  },
+  "nikolayink": {
+    "lichess_login": "nikolayink",
+    "full_name": "Николай Инкатов"
+  },
+  "vyukov3": {
+    "lichess_login": "vyukov3",
+    "full_name": "Никита Вьюков"
+  },
+  "maksimporyvai": {
+    "lichess_login": "MaximPoryvay",
+    "full_name": "Максим Порывай"
+  },
+  "a-izimetova": {
+    "lichess_login": "AlevtinaIzimetova",
+    "full_name": "Алевтина Изиметова"
+  },
+  "kenny1847": {
+    "lichess_login": "kenny1847",
+    "full_name": "Danil Dulin"
+  },
+  "avgolenkov": {
+    "lichess_login": "yautowka",
+    "full_name": "Алексей Голенков"
+  },
+  "avshipilov": {
+    "lichess_login": "avshipilov",
+    "full_name": "Артем Шипилов"
+  },
+  "stanevich": {
+    "lichess_login": "ushak_pasha",
+    "full_name": "Дмитрий Станевич"
+  },
+  "vikarp21": {
+    "lichess_login": "ViK14",
+    "full_name": "Виктор Карпенко"
+  },
+  "irekchek": {
+    "lichess_login": "irekchek",
+    "full_name": "Ирек Галиев"
+  },
+  "pomoraleo": {
+    "lichess_login": "MorLeoAlex2000",
+    "full_name": "Леонид Морозов"
+  },
+  "denisfeo523": {
+    "lichess_login": "DenisFeo",
+    "full_name": "Феоктистов Денис"
+  },
+  "mixagol": {
+    "lichess_login": "mixagol",
+    "full_name": "Михаил Голышев"
+  },
+  "ilyacookie": {
+    "lichess_login": "MurderMitten93",
+    "full_name": "Илья Алексеев"
+  },
+  "vrmaks": {
+    "lichess_login": "vrmaks",
+    "full_name": "Vadim Maksyutov"
+  },
+  "wind-eagle": {
+    "lichess_login": "Ygrex256",
+    "full_name": "Антон Керножицкий"
+  },
+  "fedor-morozov": {
+    "lichess_login": "f_a_morozov",
+    "full_name": "Морозов"
+  },
+  "sergbalakhnin": {
+    "lichess_login": "serg_alb",
+    "full_name": "Сергей Балахнин"
+  },
+  "diakovmaksim": {
+    "lichess_login": "MAKCNM28",
+    "full_name": "Дьяков Максим"
+  },
+  "vikt1305": {
+    "lichess_login": "Vikt_02",
+    "full_name": "Виктор Селезнев"
+  },
+  "pashteticus": {
+    "lichess_login": "Pashteticus",
+    "full_name": "Павел Ильин"
+  },
+  "ladine0n": {
+    "lichess_login": "ladine0n",
+    "full_name": "Владислав Кораблинов"
+  },
+  "akonduktorov": {
+    "lichess_login": "Obroten54",
+    "full_name": "Артём Кондукторов"
+  },
+  "Lyapital": {
+    "lichess_login": "lyapital",
+    "full_name": "Анастасия Лящевская"
+  },
+  "leushin": {
+    "lichess_login": "Raito-kun",
+    "full_name": "Кеша Леушин"
+  },
+  "vedsys": {
+    "lichess_login": "VedSys",
+    "full_name": "Ведерников Ярослав"
+  },
+  "sofinma": {
+    "lichess_login": "axtrace",
+    "full_name": "Матвей Софьин"
+  },
+  "maxkazak": {
+    "lichess_login": "MaxKazak",
+    "full_name": "Максим Казаков"
+  },
+  "tankovskiyko": {
+    "lichess_login": "KirItmo",
+    "full_name": "Танковский Кирилл"
+  },
+  "nvdenisov": {
+    "lichess_login": "nikitaaaa",
+    "full_name": "Денисов"
+  },
+  "nvdenisov2002": {
+    "lichess_login": "nikitaaaa",
+    "full_name": "Никита Денисов"
+  },
+  "filippov-nn": {
+    "lichess_login": "nikolayfilippov",
+    "full_name": "Николай Филиппов"
+  },
+  "miplot": {
+    "lichess_login": "uninvited",
+    "full_name": "Михаил Плоткин"
+  },
+  "ildarfaizov": {
+    "lichess_login": "ildar-faizov",
+    "full_name": "Ильдар Фаизов"
+  },
+  "cdzyura171": {
+    "lichess_login": "dzyura_christopher",
+    "full_name": "Христофор Дзюра"
+  },
+  "nutvok": {
+    "lichess_login": "LostFlim",
+    "full_name": "Николай Ковтун"
+  },
+  "isupden": {
+    "lichess_login": "isussden",
+    "full_name": "Денис Исупов"
+  },
+  "ivanz5": {
+    "lichess_login": "ilove_jokes",
+    "full_name": "Иван Жуков"
+  },
+  "paigusov": {
+    "lichess_login": "paigusov",
+    "full_name": "Андрей Пайгусов"
+  },
+  "gormulinskiy": {
+    "lichess_login": "gegorm",
+    "full_name": "Геннадий Гормулинский"
+  },
+  "vaganovfyodor": {
+    "lichess_login": "CharlesMilverton",
+    "full_name": "Федор Ваганов"
+  },
+  "f1owly": {
+    "lichess_login": "NikitaButov",
+    "full_name": "Никита Бутов"
+  },
+  "medvedevnn": {
+    "lichess_login": "mnn1",
+    "full_name": "Никита Медведев"
+  },
+  "gulvan": {
+    "lichess_login": "Gulvan2",
+    "full_name": "Никита Гуляев"
+  },
+  "vvklopov": {
+    "lichess_login": "vlad3778",
+    "full_name": "Владислав Клопов"
+  },
+  "v-glvch": {
+    "lichess_login": "heliosphan31",
+    "full_name": "Виталий Главчанский"
+  },
+  "sbread": {
+    "lichess_login": "S_bread",
+    "full_name": "Даниил Осипов"
+  },
+  "rokeakh": {
+    "lichess_login": "romarotsker",
+    "full_name": "Роман Рокеах"
+  },
+  "nitrocoloraze": {
+    "lichess_login": "lesha2002",
+    "full_name": "Алексей Матвиенко"
+  },
+  "psokovykh": {
+    "lichess_login": "python_ess",
+    "full_name": "Петр Соковых"
+  },
+  "konstartyom": {
+    "lichess_login": "konstartyom",
+    "full_name": "Константин Артём"
+  },
+  "ykotov27": {
+    "lichess_login": "debbagger",
+    "full_name": "Котов Юрий"
+  },
+  "zeeto": {
+    "lichess_login": "zeeto",
+    "full_name": "Анатолий Жеребцов"
+  },
+  "shabriri": {
+    "lichess_login": "V_shabriri",
+    "full_name": "Влад Захаренков"
+  },
+  "dmitry-zap": {
+    "lichess_login": "DmitryZap",
+    "full_name": "Дмитрий Запорожченко"
+  },
+  "solodaleks": {
+    "lichess_login": "Solodaleks",
+    "full_name": "Александр Солодовник"
+  },
+  "meganiksel": {
+    "lichess_login": "meganiksel",
+    "full_name": "Никита Селиванов"
+  },
+  "sergiusnick": {
+    "lichess_login": "sergiusnick",
+    "full_name": "Сергей Бочкарев"
+  },
+  "ibkmt": {
+    "lichess_login": "ibkmt",
+    "full_name": "Юрий Бекметов"
+  },
+  "yurybabayants": {
+    "lichess_login": "ChoPosonyOnime",
+    "full_name": "Бабаянц Юрий"
+  },
+  "rattysed": {
+    "lichess_login": "K_p_bi_c_a",
+    "full_name": "Алексей Скворцов"
+  },
+  "noblex": {
+    "lichess_login": "nob1ex",
+    "full_name": "Алексей Бледнов"
+  },
+  "Vaskind": {
+    "lichess_login": "SlayZar",
+    "full_name": "Васькин Дмитрий"
+  },
+  "sharkosergey": {
+    "lichess_login": "khanbooo",
+    "full_name": "Сергей Шарко"
+  },
+  "truephelle": {
+    "lichess_login": "berivyalyi",
+    "full_name": "Труфанов Дмитрий"
+  },
+  "karpov-all": {
+    "lichess_login": "Pokazushnik1",
+    "full_name": "Александр Карпов"
+  },
+  "amatiukh": {
+    "lichess_login": "amatyukh",
+    "full_name": "Матюх Артур"
+  },
+  "elenanadeina": {
+    "lichess_login": "PeppaMom",
+    "full_name": "Елена Надеина"
+  },
+  "mikipaw": {
+    "lichess_login": "Mikhail_Pavloff",
+    "full_name": "Михаил Павлов"
+  },
+  "denis-kolsi": {
+    "lichess_login": "freeman5357",
+    "full_name": "Денис Крживокольский"
+  },
+  "Denis-kolsi": {
+    "lichess_login": "Freeman5357",
+    "full_name": "Денис Крживокольский"
+  },
+  "rodionovrn": {
+    "lichess_login": "yarven",
+    "full_name": "Руслан Родионов"
+  },
+  "andreibpopov": {
+    "lichess_login": "NDPop",
+    "full_name": "Андрей Попов"
+  },
+  "zuevakate": {
+    "lichess_login": "nicleon15",
+    "full_name": "Екатерина Зуева"
+  },
+  "romperesypkin": {
+    "lichess_login": "PRArus",
+    "full_name": "Роман Пересыпкин"
+  },
+  "teslenkodenis": {
+    "lichess_login": "DIONISSSSSS",
+    "full_name": "Денис Тесленко"
+  },
+  "ukms": {
+    "lichess_login": "Arnold34",
+    "full_name": "Михаил Украинский"
+  },
+  "kilidi": {
+    "lichess_login": "kilidis",
+    "full_name": "Валера Килиди"
+  },
+  "edzhibilov": {
+    "lichess_login": "sokk0l",
+    "full_name": "Эмир Джибилов"
+  },
+  "vaskind": {
+    "lichess_login": "SlayZar",
+    "full_name": "Дмитрий Васькин"
+  },
+  "zhandosayupov": {
+    "lichess_login": "zhandosayupov",
+    "full_name": "Zhandos Ayupov"
+  },
+  "danwallgun": {
+    "lichess_login": "R46n4r05",
+    "full_name": "Даниил Волгин"
+  },
+  "ivanshugarov": {
+    "lichess_login": "IvanShugarov",
+    "full_name": "Иван Шугаров"
+  },
+  "skrypchenko11": {
+    "lichess_login": "EgorSkr",
+    "full_name": "Егор Скрыпченко"
+  },
+  "tenzink": {
+    "lichess_login": "Gone4336",
+    "full_name": "Константин Тензин"
+  },
+  "Tokmakov": {
+    "lichess_login": "Shakiloka1987",
+    "full_name": "Александр Токмаков"
+  },
+  "Avitella": {
+    "lichess_login": "Arslan4673",
+    "full_name": "Арслан Урташев"
+  },
+  "s-khvostov": {
+    "lichess_login": "Sergineer",
+    "full_name": "Сергей Хвостов"
+  },
+  "parfenova": {
+    "lichess_login": "ProudAloha",
+    "full_name": "Светлана Парфенова"
+  },
+  "eclecticco": {
+    "lichess_login": "arthur__s",
+    "full_name": "Артур Симонян"
+  },
+  "yistarostin": {
+    "lichess_login": "yistarostin",
+    "full_name": "Ярослав Старостин"
+  },
+  "marat1kk": {
+    "lichess_login": "marat1kk",
+    "full_name": "Марат Ишимбаев"
+  },
+  "wery0": {
+    "lichess_login": "Polivator",
+    "full_name": "Богдан Яндулов"
+  },
+  "parfen01": {
+    "lichess_login": "parfen01",
+    "full_name": "Руслан Парфёнов"
+  },
+  "bragin-fedor": {
+    "lichess_login": "bragin_F",
+    "full_name": "Брагин Фёдор"
+  },
+  "yamaxim": {
+    "lichess_login": "yamaxim",
+    "full_name": "Максим Подгородский"
+  },
+  "l3xu5": {
+    "lichess_login": "Lexasovsky",
+    "full_name": "Алексей Петрасюк"
+  },
+  "mar1k": {
+    "lichess_login": "mar1k63",
+    "full_name": "Андрей Марков"
+  },
+  "dihastro-bear": {
+    "lichess_login": "DiHASTRO",
+    "full_name": "Дмитрий Майстренко"
+  },
+  "adshish": {
+    "lichess_login": "adshish",
+    "full_name": "Александр Шишкин"
+  },
+  "vasilymaths": {
+    "lichess_login": "BlackBoarder",
+    "full_name": "Василий Волович"
+  },
+  "artpetroff": {
+    "lichess_login": "ArtPetroff",
+    "full_name": "Артём Петров"
+  },
+  "nadirbekov": {
+    "lichess_login": "nadirbekovnadir",
+    "full_name": "Надир Надирбеков"
+  },
+  "gzonis": {
+    "lichess_login": "gleb4321",
+    "full_name": "Глеб Зонис"
+  },
+  "karchigo032": {
+    "lichess_login": "meshok32",
+    "full_name": "Михаил Карчиго"
+  },
+  "lebwa82": {
+    "lichess_login": "lebwa82",
+    "full_name": "Дмитрий Парфенов"
+  },
+  "styopkin": {
+    "lichess_login": "sunglases",
+    "full_name": "Стёпкин Степан"
+  },
+  "sen04sen": {
+    "lichess_login": "sen04sen",
+    "full_name": "Арсений Стёпкин"
+  },
+  "byahor": {
+    "lichess_login": "Egor_Bondaruk",
+    "full_name": "Егор Бондарук"
+  },
+  "rusnarziev": {
+    "lichess_login": "KYKYRYC",
+    "full_name": "Руслан Нарзиев"
+  },
+  "egorrr-st": {
+    "lichess_login": "Egorios213",
+    "full_name": "Егор Сташков"
+  },
+  "twocha": {
+    "lichess_login": "two_cha",
+    "full_name": "Максим"
+  },
+  "blokhtin": {
+    "lichess_login": "nook0110",
+    "full_name": "Никита Блохтин"
+  },
+  "kirillantonov": {
+    "lichess_login": "kariel_myrr",
+    "full_name": "Kirill Antonov"
+  },
+  "sashaplygin": {
+    "lichess_login": "NativeEdge",
+    "full_name": "Семен Шаплыгин"
+  },
+  "z-i-rizaev": {
+    "lichess_login": "zoufik",
+    "full_name": "Зуфар Ризаев"
+  },
+  "judicator": {
+    "lichess_login": "CyberWarrior",
+    "full_name": "Ярослав Шумиченко"
+  },
+  "merzlyakovkg": {
+    "lichess_login": "Ri4vrd",
+    "full_name": "Кирилл Мерзляков"
+  },
+  "tabota": {
+    "lichess_login": "nprofessor",
+    "full_name": "Олег Табота"
+  },
+  "antigorky": {
+    "lichess_login": "antigorky",
+    "full_name": "Игорь Ботагов"
+  },
+  "andreipodch": {
+    "lichess_login": "AndreYYReal",
+    "full_name": "Андрей Подчищайлов"
+  },
+  "akulinmv": {
+    "lichess_login": "maximkaaa",
+    "full_name": "Акулин"
+  },
+  "anton-volk": {
+    "lichess_login": "Thelastink",
+    "full_name": "Антон Волков"
+  },
+  "luckjanov": {
+    "lichess_login": "robotic_car",
+    "full_name": "Алекс Лукьянов"
+  },
+  "redkin-r-v": {
+    "lichess_login": "rekrul",
+    "full_name": "Руслан Редькин"
+  },
+  "Alyustin": {
+    "lichess_login": "alyustin",
+    "full_name": "Анастасия Люстина"
+  },
+  "nivoynov": {
+    "lichess_login": "Nikscorp",
+    "full_name": "Никита Войнов"
+  },
+  "slon565": {
+    "lichess_login": "slon565",
+    "full_name": "Андрей Боревич"
+  },
+  "ollmaz": {
+    "lichess_login": "miyaga_0",
+    "full_name": "Олег Мазур"
+  },
+  "taksekoder": {
+    "lichess_login": "taksekoder",
+    "full_name": "Сергей Масленников"
+  },
+  "ishbaev777": {
+    "lichess_login": "Ishbaev",
+    "full_name": "Ильяс"
+  },
+  "dssotnikov": {
+    "lichess_login": "i3cheese",
+    "full_name": "Даниил Сотников"
+  },
+  "arsenicum32": {
+    "lichess_login": "arsenicum32",
+    "full_name": "Попов Арсений"
+  },
+  "artemdron": {
+    "lichess_login": "Artem_Dron",
+    "full_name": "Артём"
+  },
+  "selakovich": {
+    "lichess_login": "nikola_web",
+    "full_name": "Никола Селакович"
+  },
+  "kmechik": {
+    "lichess_login": "Konstantin_QA",
+    "full_name": "Константин Мечик"
+  },
+  "kuznetsovs": {
+    "lichess_login": "user32s",
+    "full_name": "Сергей Кузнецов"
+  },
+  "sidorov1101": {
+    "lichess_login": "lucky1101",
+    "full_name": "Андрей"
+  },
+  "klarcorall": {
+    "lichess_login": "KlarCoral",
+    "full_name": "Александр Поддувалкин"
+  },
+  "ivankhmelev": {
+    "lichess_login": "osiern",
+    "full_name": "Иван Хмелев"
+  },
+  "xxldoctor": {
+    "lichess_login": "xxldoctor",
+    "full_name": "Кирилл Хромов"
+  },
+  "iposikera": {
+    "lichess_login": "Igor_Posikera",
+    "full_name": "IGOR POSIKERA"
+  },
+  "labeauserge": {
+    "lichess_login": "mr_obama",
+    "full_name": "Илья Гришин"
+  },
+  "nikitafortin": {
+    "lichess_login": "FortinKing13",
+    "full_name": "Никита Горбачев"
+  },
+  "misterleag": {
+    "lichess_login": "Misterleag",
+    "full_name": "Максим Коновалов"
+  },
+  "narakarimova": {
+    "lichess_login": "nara",
+    "full_name": "Каримова Гюльнара"
+  },
+  "frolovandrei": {
+    "lichess_login": "andreyyfrolov",
+    "full_name": "Андрей Фролов"
+  },
+  "nadisemmi": {
+    "lichess_login": "Meirit13",
+    "full_name": "Надежда Семенова"
+  },
+  "sun1x337": {
+    "lichess_login": "Fedorov_Boris",
+    "full_name": "Борис Федоров"
+  },
+  "bazh-vladimir": {
+    "lichess_login": "normolidze",
+    "full_name": "Владимир Бажанов"
+  },
+  "kolmogorovl": {
+    "lichess_login": "Gasper7777",
+    "full_name": "Арсений Колмогоров"
+  },
+  "timoshenkobog": {
+    "lichess_login": "timoshenkobog",
+    "full_name": "Богдан Тимошенко"
+  },
+  "tastaffev": {
+    "lichess_login": "astaff39",
+    "full_name": "Тарас Астафьев"
+  },
+  "alinatimir": {
+    "lichess_login": "alinatimir",
+    "full_name": "Алина Тимиргалеева"
+  },
+  "minley-td": {
+    "lichess_login": "Leysun12",
+    "full_name": "Лейсан Мингалеева"
+  },
+  "jorabek1009": {
+    "lichess_login": "JorabekSayfiddinov",
+    "full_name": "Jorabek Sayfiddinov"
+  },
+  "orst3ed": {
+    "lichess_login": "orst3ed",
+    "full_name": "Тимофей Кушнеревич"
+  },
+  "seniffa": {
+    "lichess_login": "seniffa",
+    "full_name": "анастасия душечкина"
+  },
+  "azizavizov": {
+    "lichess_login": "ZiZa",
+    "full_name": "Азиз Авизов"
+  },
+  "dimennoi": {
+    "lichess_login": "qwedimon",
+    "full_name": "Дмитрий Именной"
+  },
+  "dima-randb": {
+    "lichess_login": "Randb007",
+    "full_name": "Дмитрий Игнатьев"
+  },
+  "denisyuk819": {
+    "lichess_login": "Charon69",
+    "full_name": "Илья Денисюк"
+  },
+  "nikitaglad": {
+    "lichess_login": "BigSelskiyBoss",
+    "full_name": "Никита Ашихмин"
+  },
+  "redio": {
+    "lichess_login": "justxaki",
+    "full_name": "Игорь Редин"
+  },
+  "dekoxd17": {
+    "lichess_login": "Dekoxdxd",
+    "full_name": "Александр Деко"
+  },
+  "dyachenko1703": {
+    "lichess_login": "shikari1703",
+    "full_name": "Дарья Дьяченко"
+  },
+  "dofensmirtzz": {
+    "lichess_login": "dofensmirtzz",
+    "full_name": "Тимофей Никитюк"
+  },
+  "madeinheaven": {
+    "lichess_login": "madeinheaven19",
+    "full_name": "Летяго Глеб"
+  },
+  "egori42014": {
+    "lichess_login": "LilFrudel",
+    "full_name": "Егор Монич"
+  },
+  "cblban": {
+    "lichess_login": "cblban",
+    "full_name": "Константин Шило"
+  },
+  "shilovamarie": {
+    "lichess_login": "ShilovaM",
+    "full_name": "Мария Шилова"
+  },
+  "borisenkoegr": {
+    "lichess_login": "Alderonzzzo",
+    "full_name": "Егор Борисенко"
+  },
+  "ivanovskiyura": {
+    "lichess_login": "P_R_O_C_Y_O_N",
+    "full_name": "Юрий Ивановский"
+  },
+  "vexmythoclast": {
+    "lichess_login": "vexmythoclast",
+    "full_name": "Антон Маслов"
+  },
+  "jahongirmurod": {
+    "lichess_login": "JonnyMR",
+    "full_name": "Джахангир Мурадов"
+  },
+  "nik-ostapchuk": {
+    "lichess_login": "Hell_Kitten",
+    "full_name": "Николай Остапчук"
+  },
+  "mdefo63": {
+    "lichess_login": "mdefo63",
+    "full_name": "Ярослав Малыхин"
+  },
+  "sanjar9977": {
+    "lichess_login": "SanjarAbdullaev",
+    "full_name": "Sanjar Abdullayev"
+  },
+  "vlad1m1rsp1cy": {
+    "lichess_login": "vlad1m1rsp1cy",
+    "full_name": "Владимир Бабаджанов"
+  },
+  "shindisenshi": {
+    "lichess_login": "shindik",
+    "full_name": "Александр Елисеев"
+  },
+  "adess": {
+    "lichess_login": "adessito",
+    "full_name": "Алексей Есин"
+  },
+  "ИринаПожидаеваir-pozhidaeva": {
+    "lichess_login": "qwerbvdfvx",
+    "full_name": "Ирина Пожидаева"
+  },
+  "ir-pozhidaeva": {
+    "lichess_login": "irina_pozh",
+    "full_name": "Ирина Пожидаева"
+  },
+  "ЕлизаветаДороганьdorogan": {
+    "lichess_login": "ЕлизаветаДороганьdorogan",
+    "full_name": "Елизавета Дорогань"
+  },
+  "gallyamovroma": {
+    "lichess_login": "revelationcat",
+    "full_name": "Рома Галлямов"
+  },
+  "tewbo": {
+    "lichess_login": "Evklid1317",
+    "full_name": "Богдан Городнов"
+  },
+  "impalam-ext": {
+    "lichess_login": "Skazka_ex09",
+    "full_name": "Игорь Паламарчук"
+  },
+  "Dioroki08": {
+    "lichess_login": "Dioroki08",
+    "full_name": "Даниил Васильев"
+  },
+  "tkurilchik": {
+    "lichess_login": "tati_0812",
+    "full_name": "Татьяна Курильчик"
+  },
+  "muhammads": {
+    "lichess_login": "muhammads",
+    "full_name": "Muhammad Sharjeel Ghaffar"
+  },
+  "srmarkov": {
+    "lichess_login": "gonnadieofcringe",
+    "full_name": "Марков Степан"
+  },
+  "890530400696": {
+    "lichess_login": "890530400696",
+    "full_name": "Назик Сарсенбинова"
+  },
+  "kr-konst": {
+    "lichess_login": "ERR-kr-konst",
+    "full_name": "Константин Крылов"
+  },
+  "besaevaaza": {
+    "lichess_login": "Baza0707",
+    "full_name": "Аза Бесаева"
+  },
+  "Rakhim27": {
+    "lichess_login": "Rakhim27",
+    "full_name": "Rakhim Eshmuratov"
+  },
+  "dani4sokol": {
+    "lichess_login": "R_U_I_N_A",
+    "full_name": "Daniil Sakal"
+  },
+  "azimov454": {
+    "lichess_login": "AvAzimov",
+    "full_name": "Авазбек Азимов"
+  },
+  "niastsiukyuri": {
+    "lichess_login": "niastsiukyuri",
+    "full_name": "Нестюк Ю.Н."
+  },
+  "baha369": {
+    "lichess_login": "baha369",
+    "full_name": "Бахшибекоа Гаджиага"
+  },
+  "ananastasiadi": {
+    "lichess_login": "ananastasiadi",
+    "full_name": "Анастасия Чурилова"
+  },
+  "sky167": {
+    "lichess_login": "sky167",
+    "full_name": "Денис Гусенцов"
+  },
+  "bakirbakhitov": {
+    "lichess_login": "Abubakir1Bakhitovich",
+    "full_name": "Абубакир Нуратдинов"
+  },
+  "adesham": {
+    "lichess_login": "TheTreator",
+    "full_name": "Даниил Андреев"
+  },
+  "aidsdd": {
+    "lichess_login": "AIDSDD",
+    "full_name": "Илья Анферов"
+  },
+  "bekzodmg-58": {
+    "lichess_login": "bekzodmg",
+    "full_name": "Bekzod Rasulov"
+  },
+  "shishkinmisha": {
+    "lichess_login": "MikhailShishkin",
+    "full_name": "Михаил Шишкин"
+  },
+  "mantic12": {
+    "lichess_login": "malchik12",
+    "full_name": "Владимир Кузнецов"
+  },
+  "vlad-arakelov": {
+    "lichess_login": "VladArakelov",
+    "full_name": "Владислав Аракелов"
+  },
+  "ivandyach": {
+    "lichess_login": "IvanDyachenko",
+    "full_name": "Иван Дьяченко"
+  },
+  "eventhorizon": {
+    "lichess_login": "Sneedas",
+    "full_name": "Коновалов Марк"
+  },
+  "bartashruslan": {
+    "lichess_login": "NtheP",
+    "full_name": "Руслан Бартош"
+  },
+  "ras1mka": {
+    "lichess_login": "Ras1mka",
+    "full_name": "Миначев"
+  },
+  "agentgabena": {
+    "lichess_login": "n1krel",
+    "full_name": "Никита Котельников"
+  },
+  "knoxvilleroud": {
+    "lichess_login": "Knoxvilleroudd",
+    "full_name": "Николай Селиверстов"
+  },
+  "Ova1144": {
+    "lichess_login": "vitaly1144",
+    "full_name": "Овчинников Виталий"
+  },
+  "yazakhar": {
+    "lichess_login": "montykai",
+    "full_name": "Захар Яковлев"
+  },
+  "lyaminartyom": {
+    "lichess_login": "PojiloiChakChak",
+    "full_name": "Артём Лямин"
+  },
+  "gigachield": {
+    "lichess_login": "gigachield",
+    "full_name": "Александр Алексеев"
+  },
+  "bozhenkogle": {
+    "lichess_login": "AdrenaLime_e",
+    "full_name": "Глеб Боженко"
+  },
+  "violetopropan": {
+    "lichess_login": "violetopropan",
+    "full_name": "Никита Торунов"
+  },
+  "mariazaz": {
+    "lichess_login": "maria_Anikelll",
+    "full_name": "Мария Алябьева"
+  },
+  "lexeyo": {
+    "lichess_login": "lexeyo",
+    "full_name": "Алексей Остапенко"
+  },
+  "kristivlasova": {
+    "lichess_login": "Kristina_31rus",
+    "full_name": "Власова Кристина"
+  },
+  "svzolotaryova": {
+    "lichess_login": "svzo",
+    "full_name": "Золотарёва Светлана"
+  },
+  "КонстантинЕленикkostyayatsok": {
+    "lichess_login": "kostyayatsok",
+    "full_name": "Константин Еленик"
+  },
+  "vaxob-sa": {
+    "lichess_login": "MaX80808",
+    "full_name": "Саттаров Абдулвахоб"
+  },
+  "pustovalova47": {
+    "lichess_login": "Trisha-yndx",
+    "full_name": "Татьяна Пустовалова"
+  },
+  "glazed_cheese_day": {
+    "lichess_login": "kentkk2312",
+    "full_name": "Макс Коржиков"
+  },
+  "ruslanmukha": {
+    "lichess_login": "rmukha",
+    "full_name": "Руслан Мухаметдинов"
+  },
+  "asemenyuta": {
+    "lichess_login": "Semenant",
+    "full_name": "Антон Семенюта"
+  },
+  "slovenberg": {
+    "lichess_login": "slovenberg",
+    "full_name": "Максим Словеснов"
+  },
+  "dorutengu": {
+    "lichess_login": "Dorubeebu",
+    "full_name": "Тимур Шарифулин"
+  },
+  "ilivanov90": {
+    "lichess_login": "Def_joint",
+    "full_name": "Илья ИВанов"
+  },
+  "kasperovich": {
+    "lichess_login": "NotImplemented",
+    "full_name": "михаил касперович"
+  },
+  "mzhangir": {
+    "lichess_login": "Mubinov",
+    "full_name": "Мубинов Жангир"
+  },
+  "qqqzZaaa1": {
+    "lichess_login": "VlasovUfa",
+    "full_name": "Власов Илья"
+  },
+  "ajdyngalievb": {
+    "lichess_login": "pyth0n_3003",
+    "full_name": "Бекзад Айдынгалиев"
+  },
+  "armaloona": {
+    "lichess_login": "ANitsievskaya",
+    "full_name": "Анна Нициевская"
+  },
+  "lyoka": {
+    "lichess_login": "akoyl",
+    "full_name": "Олег Меньков"
+  },
+  "alyustin": {
+    "lichess_login": "AnastasiaLyustina",
+    "full_name": "Анастасия Люстина"
+  },
+  "muah_zhannaa": {
+    "lichess_login": "muah_zhannaa",
+    "full_name": "Жанна Пантюхина"
+  },
+  "khilazhev-ghz": {
+    "lichess_login": "GHz30",
+    "full_name": "Кирилл Хилажев"
+  },
+  "mxikmatov": {
+    "lichess_login": "salferpro",
+    "full_name": "Мухаммаджон Хикматов"
+  },
+  "diamenova": {
+    "lichess_login": "deandkmn",
+    "full_name": "Дина Аменова"
+  },
+  "fedyuksergey": {
+    "lichess_login": "Znowball",
+    "full_name": "Сергей Федюк"
+  },
+  "d-y-ivanov": {
+    "lichess_login": "dimani11",
+    "full_name": "Иванов Дмитрий"
+  },
+  "egorovpavel26": {
+    "lichess_login": "game_over26",
+    "full_name": "Павел Егоров"
+  },
+  "snagrus": {
+    "lichess_login": "Snagry",
+    "full_name": "Август Симаков"
+  },
+  "052619107": {
+    "lichess_login": "052619107",
+    "full_name": "Назым Сарсенбинова"
+  },
+  "Rocky": {
+    "lichess_login": "Irakli_R",
+    "full_name": "Ираклий Рехвиашвили"
+  },
+  "antipov8alex": {
+    "lichess_login": "Tipich",
+    "full_name": "Александр Антипов"
+  },
+  "vasilevvandre": {
+    "lichess_login": "Moravskii",
+    "full_name": "Андрей Васильев"
+  },
+  "irinamelnik55": {
+    "lichess_login": "Irina_M-V_55",
+    "full_name": "Ирина Мельник"
+  },
+  "mazkaegor": {
+    "lichess_login": "XIIIWuduIIIX",
+    "full_name": "Мазка Егор"
+  },
+  "sv9ichennik": {
+    "lichess_login": "Sv9ichennik",
+    "full_name": "Илья Третьяков"
+  },
+  "hramogrib": {
+    "lichess_login": "hramogrib",
+    "full_name": "храмова ольга"
+  },
+  "velginadiana": {
+    "lichess_login": "de_ville7",
+    "full_name": "Диана Вельгина"
+  },
+  "dadaxonovaziz": {
+    "lichess_login": "wondergg99",
+    "full_name": "Мухаммадазиз Дадахонов"
+  },
+  "i-vpe": {
+    "lichess_login": "i-vpe",
+    "full_name": "Павел Воронов"
+  },
+  "chemodats": {
+    "lichess_login": "z4z4za",
+    "full_name": "Татьяна Чемоданова"
+  },
+  "mexrojbekx": {
+    "lichess_login": "mexrojbekxamidjanovgmail.com",
+    "full_name": "Хомиджонов Мехрожбек"
+  },
+  "timuryanglyae": {
+    "lichess_login": "misterikl",
+    "full_name": "Тимур Янгляев"
+  },
+  "e-v-poroshina": {
+    "lichess_login": "KatyaMak",
+    "full_name": "Екатерина Порошина"
+  },
+  "usikov": {
+    "lichess_login": "relonger",
+    "full_name": "Александр Усиков"
+  },
+  "imeagle": {
+    "lichess_login": "imeagle213",
+    "full_name": "Никита Курноскин"
+  },
+  "asixdi": {
+    "lichess_login": "asix_one",
+    "full_name": "Аслан Дидаев"
+  },
+  "kub999": {
+    "lichess_login": "beirigos",
+    "full_name": "Денис Тонкошкуров"
+  },
+  "andrejdem": {
+    "lichess_login": "andreydem42",
+    "full_name": "Андрей Дементьев"
+  },
+  "andrejde": {
+    "lichess_login": "andreydem42",
+    "full_name": "Андрей Дементьев"
+  },
+  "egorovmatvey": {
+    "lichess_login": "wesarone",
+    "full_name": "Егоров Матвей"
+  },
+  "daniilchernov": {
+    "lichess_login": "DaniilChernovv",
+    "full_name": "Даниил Чернов"
+  },
+  "mordex1328": {
+    "lichess_login": "morpex1328",
+    "full_name": "Иван Крашенинников"
+  },
+  "MrKakTyZ": {
+    "lichess_login": "MrKakTyZ",
+    "full_name": "Иван Новицкий"
+  },
+  "anvarovs03": {
+    "lichess_login": "anvarovs",
+    "full_name": "Анваров Самандар"
+  },
+  "galabala90": {
+    "lichess_login": "Po1kaD0t",
+    "full_name": "Данила Галабала"
+  },
+  "chirchiq": {
+    "lichess_login": "rustam_24",
+    "full_name": "Вакилов Рустам"
+  },
+  "drewzz": {
+    "lichess_login": "drewzzzz",
+    "full_name": "Андрей Михеев"
+  },
+  "victoria-dei": {
+    "lichess_login": "victoria-dei",
+    "full_name": "Виктория Тесёлкина"
+  },
+  "vlad-zharkov": {
+    "lichess_login": "Utakata_124",
+    "full_name": "Владислав Жарков"
+  },
+  "Milana10112011-2": {
+    "lichess_login": "vasilevvandre",
+    "full_name": "Андрей Васильев"
+  },
+  "cur-0k": {
+    "lichess_login": "Cur0k",
+    "full_name": "Алексей Меньшенин"
+  },
+  "elysiumof": {
+    "lichess_login": "Mikonchik",
+    "full_name": "Дмитрий Фалалеев"
+  },
+  "aidargalim": {
+    "lichess_login": "ParisAI",
+    "full_name": "Айдар Галимуллин"
+  },
+  "zakhil": {
+    "lichess_login": "Nopperapon",
+    "full_name": "Захаров Илья"
+  },
+  "reginarem": {
+    "lichess_login": "ReginaSaidalkhanova",
+    "full_name": "Сайдалханова Регина Исаевна"
+  },
+  "nurlan1999": {
+    "lichess_login": "nurlan1999",
+    "full_name": "Нурлан Жусип"
+  },
+  "ferrumbasso": {
+    "lichess_login": "ferrumbasso",
+    "full_name": "Александр Ермоленко"
+  },
+  "rayklose": {
+    "lichess_login": "R_Klose",
+    "full_name": "Клюкин Андрей"
+  },
+  "i-vernigora": {
+    "lichess_login": "DeadDeity",
+    "full_name": "Илья Вернигора"
+  },
+  "farforfate": {
+    "lichess_login": "farforfate",
+    "full_name": "Валерия Чигвинцева"
+  },
+  "dinis02": {
+    "lichess_login": "dinis02",
+    "full_name": "Динис Ибатуллин"
+  },
+  "yaroslavgd": {
+    "lichess_login": "DeadY99",
+    "full_name": "ЯРОСЛАВ ГЛАДКИХ"
+  },
+  "aqchrome": {
+    "lichess_login": "AqChrome",
+    "full_name": "Сергей Ёлкин"
+  },
+  "gtsynovkin": {
+    "lichess_login": "Tsynovkin",
+    "full_name": "Герман Цыновкин"
+  },
+  "erlankinzh": {
+    "lichess_login": "kinzhibai",
+    "full_name": "Ерлан Кинжебаев"
+  },
+  "kmshvab": {
+    "lichess_login": "kmshvab",
+    "full_name": "Кристина Шваб"
+  },
+  "aivar-yandex": {
+    "lichess_login": "Grim_Reaper",
+    "full_name": "Айвар Изтелеуов"
+  },
+  "antoinesh": {
+    "lichess_login": "Shoggothy_Thinktank",
+    "full_name": "Антон Шатров"
+  },
+  "andrewshubin": {
+    "lichess_login": "andrew_shubin",
+    "full_name": "Андрей Шубин"
+  },
+  "wtiger": {
+    "lichess_login": "Хайрутдинов",
+    "full_name": "Марат"
+  },
+  "savindanil": {
+    "lichess_login": "Savin_Danil",
+    "full_name": "Данил Савин"
+  },
+  "zooomzyak": {
+    "lichess_login": "Zooomzyak",
+    "full_name": "Никитин Артем"
+  },
+  "sankovichzak": {
+    "lichess_login": "Hy_u_zachem",
+    "full_name": "Захар Санкович"
+  },
+  "nikola-erm": {
+    "lichess_login": "NikolayErmolin",
+    "full_name": "Николай Ермолин"
+  },
+  "skobeevmaksim": {
+    "lichess_login": "Makssk95",
+    "full_name": "Максим Скобеев"
+  },
+  "aivar-yandexгдемоёписьмоспаролемдлявходаужетурнирзавершёнтретийденьпишу...": {
+    "lichess_login": "Grim_Reaper",
+    "full_name": "Айвар Изтелеув"
+  },
+  "timertllina": {
+    "lichess_login": "timertllina",
+    "full_name": "Эллина Тимершаяхова"
+  },
+  "aivar-yandexужедесятыйразпишугдепарольнавход": {
+    "lichess_login": "Grim_Reaper",
+    "full_name": "Айвар Изтелеуов"
+  },
+  "bekhzod": {
+    "lichess_login": "normetov",
+    "full_name": "Бекзод"
+  },
+  "ozavorotniaia": {
+    "lichess_login": "Ozavorotniaia",
+    "full_name": "Заворотняя Оксана"
+  },
+  "ivantaranets": {
+    "lichess_login": "ivantaranets",
+    "full_name": "Иван Таранец"
+  },
+  "tony-prots": {
+    "lichess_login": "tony-prots",
+    "full_name": "Антон Проценко"
+  },
+  "sempav": {
+    "lichess_login": "icuken23",
+    "full_name": "Семашко Павел"
+  },
+  "determinant": {
+    "lichess_login": "niixon",
+    "full_name": "Андрей Макеев"
+  },
+  "deangalimov": {
+    "lichess_login": "deanMiller54",
+    "full_name": "Галимов"
+  },
+  "o-o-karyakin": {
+    "lichess_login": "Oleg_Karyakin90",
+    "full_name": "Олег Карякин"
+  },
+  "sk0zah": {
+    "lichess_login": "k0zah",
+    "full_name": "Никита Спирин"
+  },
+  "alex1124": {
+    "lichess_login": "Moldovan1124",
+    "full_name": "Алексей Курчаков"
+  },
+  "iarodionov": {
+    "lichess_login": "iarodionov",
+    "full_name": "Илья Родионов"
+  },
+  "ruslanbokohod": {
+    "lichess_login": "Hukutoc296",
+    "full_name": "Руслан Бокоход"
+  },
+  "primepskov": {
+    "lichess_login": "Tupo-DAUN",
+    "full_name": "Роман Примеров"
+  },
+  "mariashvets5": {
+    "lichess_login": "Maria911",
+    "full_name": "Швец"
+  },
+  "anberezhnoi": {
+    "lichess_login": "beregt",
+    "full_name": "Анатолий Бережной"
+  },
+  "katya6457": {
+    "lichess_login": "katya6457",
+    "full_name": "Екатерина Галкина"
+  },
+  "pavelvasilev": {
+    "lichess_login": "vasilevp",
+    "full_name": "Павел Васильев"
+  },
+  "corso89": {
+    "lichess_login": "corso89",
+    "full_name": "Иванова"
+  },
+  "styleofartist": {
+    "lichess_login": "Нету",
+    "full_name": "Липарит (неважно)"
+  },
+  "rasul-glashev": {
+    "lichess_login": "glahiator",
+    "full_name": "Расул Глашев"
+  },
+  "okvrun": {
+    "lichess_login": "CosXam",
+    "full_name": "Константин Овчинников"
+  },
+  "Billysher771": {
+    "lichess_login": "Billysher",
+    "full_name": "Иван Беляев"
+  },
+  "anpvlov": {
+    "lichess_login": "Dixlofoz",
+    "full_name": "Андрей Павлов"
+  },
+  "haritonov-a": {
+    "lichess_login": "haritonov-a",
+    "full_name": "Андрей Харитонов"
+  },
+  "vasyastepanov": {
+    "lichess_login": "p1lot123",
+    "full_name": "Василий Степанов"
+  },
+  "n-golubev-gol": {
+    "lichess_login": "Sangvinium",
+    "full_name": "Николай Голубев"
+  },
+  "moath-alali": {
+    "lichess_login": "moath_alali_9494",
+    "full_name": "Моаз Аль Али"
+  },
+  "codehun7er": {
+    "lichess_login": "codehun7er",
+    "full_name": "Турал Надиров"
+  },
+  "luckyfirst70": {
+    "lichess_login": "LuckyFirst1",
+    "full_name": "Александр Мондраков"
+  },
+  "svd05": {
+    "lichess_login": "Valiant05",
+    "full_name": "Тимур Меджидов"
+  },
+  "kinsakurai": {
+    "lichess_login": "kinsakurai",
+    "full_name": "Владислав Долгих"
+  },
+  "cloexec": {
+    "lichess_login": "Sacr1ficer",
+    "full_name": "Дубинин Даниил"
+  },
+  "kusartvas": {
+    "lichess_login": "densmit",
+    "full_name": "Артём Кушенков"
+  },
+  "lure-ilya": {
+    "lichess_login": "L1mple1",
+    "full_name": "Илья Лурье"
+  },
+  "vpatmn": {
+    "lichess_login": "VpA2Man",
+    "full_name": "Павел Вышегородсих"
+  },
+  "zondberg": {
+    "lichess_login": "vershsud",
+    "full_name": "Зондберг Даниил"
+  },
+  "liparit": {
+    "lichess_login": "Darklordsss",
+    "full_name": "Геннадий"
+  },
+  "shvabkm": {
+    "lichess_login": "shvabkm",
+    "full_name": "Кристина Шваб"
+  },
+  "maiorovvlad": {
+    "lichess_login": "sanseikidan",
+    "full_name": "Майоров владимир"
+  },
+  "vladazhirnova": {
+    "lichess_login": "vladazhirnova",
+    "full_name": "Жирнова Влада"
+  },
+  "panovegor": {
+    "lichess_login": "Zjuja",
+    "full_name": "Егор Панов"
+  },
+  "hatshess": {
+    "lichess_login": "hatshess",
+    "full_name": "Анастасия Богословская"
+  },
+  "hatshess09": {
+    "lichess_login": "hatshess",
+    "full_name": "Анастасия Богословская"
+  },
+  "wolv199919": {
+    "lichess_login": "wolv199919",
+    "full_name": "Гризоглазов Александр"
+  },
+  "dimisio1": {
+    "lichess_login": "dimisio",
+    "full_name": "Дмитрий Мироненко"
+  },
+  "ivarzmanowski": {
+    "lichess_login": "Cpi260",
+    "full_name": "Иван Змановский"
+  },
+  "kanon": {
+    "lichess_login": "zkanon",
+    "full_name": "Богданов Кирилл"
+  },
+  "atanapurple": {
+    "lichess_login": "atanapurple",
+    "full_name": "Ян Рейманн"
+  },
+  "islam5357": {
+    "lichess_login": "islam5357",
+    "full_name": "Islam Pardabayev"
+  },
+  "pickmegirl": {
+    "lichess_login": "KolyaAndreev",
+    "full_name": "Никита Аполлонов"
+  },
+  "a-aakimov2": {
+    "lichess_login": "MrSworm",
+    "full_name": "Альберт Акимов"
+  },
+  "kytiflessles": {
+    "lichess_login": "kytiflek",
+    "full_name": "Диана Шигапова"
+  },
+  "gtcarukian": {
+    "lichess_login": "Gukasik",
+    "full_name": "Гукас Царукян"
+  },
+  "tsvroman": {
+    "lichess_login": "RTsvet",
+    "full_name": "Роман Цветаев"
+  },
+  "novruzov-evg": {
+    "lichess_login": "Cherna9_Audi_o888oo",
+    "full_name": "Евгений Новрузов"
+  },
+  "Novruzov-evg": {
+    "lichess_login": "Cherna9_Audi_o888oo",
+    "full_name": "Евгений Новрузов"
+  },
+  "kakashi": {
+    "lichess_login": "Vagiz_Daudov",
+    "full_name": "Вагиз Даудов"
+  },
+  "avrazin": {
+    "lichess_login": "cosmonavt88",
+    "full_name": "Разин Алексей"
+  },
+  "lutfillo": {
+    "lichess_login": "lutfilloabdukhamidov",
+    "full_name": "Лутфилло Абдухамидов"
+  },
+  "timurzhang": {
+    "lichess_login": "Freddy135",
+    "full_name": "Тимур Жангалиев"
+  },
+  "zyakovlev": {
+    "lichess_login": "montykai",
+    "full_name": "Захар Яковлев"
+  },
+  "kost9shalaev": {
+    "lichess_login": "kost9shalaev",
+    "full_name": "Константин Шалаев"
+  },
+  "gershun": {
+    "lichess_login": "Cheesy11",
+    "full_name": "Дмитрий Гершун"
+  },
+  "sergevkim": {
+    "lichess_login": "mrkimster",
+    "full_name": "Сергей Ким"
+  },
+  "leonsasha": {
+    "lichess_login": "Booorobooro",
+    "full_name": "Александра Разина"
+  },
+  "n-yashin": {
+    "lichess_login": "VeseliyBegemot",
+    "full_name": "Николай Яшин"
+  },
+  "katya139": {
+    "lichess_login": "katerinakaterina0303",
+    "full_name": "Екатерина Горбунова"
+  },
+  "iren1983": {
+    "lichess_login": "iren1983",
+    "full_name": "Ирина Горбунова"
+  },
+  "mallardd": {
+    "lichess_login": "YaKiraM",
+    "full_name": "Aleksey Malkov"
+  },
+  "aramais655": {
+    "lichess_login": "aramais655",
+    "full_name": "Арамаис Гулинян"
+  },
+  "frogelis": {
+    "lichess_login": "ElisFrog",
+    "full_name": "Элис Фрог"
+  },
+  "rsamoilov10": {
+    "lichess_login": "romajansa",
+    "full_name": "Роман Самойлов"
+  },
+  "vlovepopov": {
+    "lichess_login": "Uradooo",
+    "full_name": "Владислав Попов"
+  },
+  "ermakovartem": {
+    "lichess_login": "Spechnaz200",
+    "full_name": "Ермаков Артем"
+  },
+  "jrcfyf": {
+    "lichess_login": "Oksanavladimirrovna",
+    "full_name": "Оксана Щетнева"
+  },
+  "mishatron": {
+    "lichess_login": "sanestFUstudent",
+    "full_name": "Michael Romanov"
+  },
+  "artyom448": {
+    "lichess_login": "artyom448",
+    "full_name": "Артём Фитисов"
+  },
+  "irynabruyok": {
+    "lichess_login": "IrinaBrk",
+    "full_name": "Ирина Бруёк"
+  },
+  "rodiokate": {
+    "lichess_login": "rodiokate",
+    "full_name": "Рина Родионова"
+  },
+  "vszholobov": {
+    "lichess_login": "vszholobov",
+    "full_name": "Всеволод Жолобов"
+  },
+  "yomijon17": {
+    "lichess_login": "yomi",
+    "full_name": "Муроджон Ёкубов"
+  },
+  "vasbur": {
+    "lichess_login": "vasbur79",
+    "full_name": "Василий Бурнин"
+  },
+  "hikevoskanian": {
+    "lichess_login": "JadenMorris",
+    "full_name": "Айк Восканян"
+  },
+  "pogoreltsev-a": {
+    "lichess_login": "Gorelkison",
+    "full_name": "Александр Погорельцев"
+  },
+  "Muckdir": {
+    "lichess_login": "Muckdir",
+    "full_name": "Донат Горохов"
+  },
+  "drakoper": {
+    "lichess_login": "Drakoper",
+    "full_name": "Тимофей Амелин"
+  },
+  "annasenyurina": {
+    "lichess_login": "annushkasen",
+    "full_name": "Анна Сенюрина"
+  },
+  "тест": {
+    "lichess_login": "тест",
+    "full_name": "тест"
+  },
+  "pinchuk-work": {
+    "lichess_login": "tzrs",
+    "full_name": "Александр Пинчук"
+  },
+  "vnshk": {
+    "lichess_login": "Vaneshik",
+    "full_name": "Максим Чусовлянов"
+  },
+  "leosolomatov": {
+    "lichess_login": "Leonid9701",
+    "full_name": "Леонид Соломатов"
+  },
+  "kolzuk": {
+    "lichess_login": "kolzuk",
+    "full_name": "Айтал Багардынов"
+  },
+  "peter40127": {
+    "lichess_login": "peterkrotov",
+    "full_name": "Пётр Кротов"
+  },
+  "prokopovnv": {
+    "lichess_login": "Kopa0719",
+    "full_name": "Прокопов Никита"
+  },
+  "stepan-k": {
+    "lichess_login": "stknazev",
+    "full_name": "Степан Костюхин"
+  },
+  "sergeytsaplin": {
+    "lichess_login": "sert34",
+    "full_name": "Сергей Цаплин"
+  },
+  "eukarpovich": {
+    "lichess_login": "karphub",
+    "full_name": "Евгений Карпович"
+  },
+  "jeeez": {
+    "lichess_login": "Jeeezzy",
+    "full_name": "Игорь Ведерников"
+  },
+  "d-o-baranets": {
+    "lichess_login": "srednyak34",
+    "full_name": "Дмитрий Баранец"
+  },
+  "khalilonline": {
+    "lichess_login": "simplykhalil",
+    "full_name": "Халиль Шараф"
+  },
+  "mihaelverde": {
+    "lichess_login": "babayodelasabana",
+    "full_name": "Михаил Лыков"
+  },
+  "moahim": {
+    "lichess_login": "GodOfDota2",
+    "full_name": "Иван Левицкий"
+  },
+  "muratom42": {
+    "lichess_login": "muratom42",
+    "full_name": "Муратов"
+  },
+  "MrNykterstein": {
+    "lichess_login": "DrunkDrowningInRiver",
+    "full_name": "Егор Анисевич"
+  },
+  "kecheshir": {
+    "lichess_login": "kecheshir",
+    "full_name": "Егор Петров"
+  },
+  "viktoriiayand": {
+    "lichess_login": "kvikkifreakki",
+    "full_name": "ви"
+  },
+  "eksone": {
+    "lichess_login": "EKSONess",
+    "full_name": "Александр Герасименко"
+  },
+  "gainutdinov97": {
+    "lichess_login": "kama_97",
+    "full_name": "Камиль Гайнутдинов"
+  },
+  "jisomiddinov": {
+    "lichess_login": "LuckyJoni",
+    "full_name": "Жонибек Исомиддинов"
+  },
+  "simonianara": {
+    "lichess_login": "ara_sim",
+    "full_name": "Ара Симонян"
+  },
+  "RazeWall": {
+    "lichess_login": "RazeWall",
+    "full_name": "Никита Астанин"
+  },
+  "zotov-biz": {
+    "lichess_login": "alexander_zotov",
+    "full_name": "Зотов"
+  },
+  "nikasmikka": {
+    "lichess_login": "Smikka",
+    "full_name": "Вероника Смирнова"
+  },
+  "maksimkask": {
+    "lichess_login": "EHOTbi4",
+    "full_name": "Максим Сергеев"
+  },
+  "onishchuk-d": {
+    "lichess_login": "penobulyator",
+    "full_name": "Дмитрий Онищук"
+  },
+  "thamgr": {
+    "lichess_login": "the_amazing_grape",
+    "full_name": "Василий Виноградов"
+  },
+  "vs-eremin": {
+    "lichess_login": "vs-eremin",
+    "full_name": "Вадим Ерёмин"
+  },
+  "kovalevvvvv": {
+    "lichess_login": "qavkour",
+    "full_name": "Илья Ковалев"
+  },
+  "bsaf": {
+    "lichess_login": "HardTack",
+    "full_name": "Сафин Булат"
+  },
+  "alexy1999": {
+    "lichess_login": "Alexey12356",
+    "full_name": "Алексей Абрамов"
+  },
+  "blacktea": {
+    "lichess_login": "blacktea_cloud",
+    "full_name": "Николай Константинов"
+  },
+  "bastavasin": {
+    "lichess_login": "Yndxpower",
+    "full_name": "Игорь Прядко"
+  },
+  "exist1": {
+    "lichess_login": "exist15",
+    "full_name": "Тикунов Андрей"
+  },
+  "va12silisa": {
+    "lichess_login": "ChessPlayer0_0",
+    "full_name": "Дмитриева"
+  },
+  "Itdima": {
+    "lichess_login": "Chudikov",
+    "full_name": "Дмитрий Шурдуков"
+  },
+  "itdima": {
+    "lichess_login": "chudikov",
+    "full_name": "Дмитрий Шурдуков"
+  },
+  "stalkerct": {
+    "lichess_login": "chessghern",
+    "full_name": "Максим Мокин"
+  },
+  "atokarew": {
+    "lichess_login": "alextokarew",
+    "full_name": "Александр Токарев"
+  },
+  "zhizhelev": {
+    "lichess_login": "andzh1",
+    "full_name": "Андрей Жижелев"
+  },
+  "bangod": {
+    "lichess_login": "Bangod",
+    "full_name": "Богдан Крапивин"
+  },
+  "ratdale": {
+    "lichess_login": "RDale",
+    "full_name": "Кирилл Кубышин"
+  },
+  "xaydarivamir": {
+    "lichess_login": "Res7ky",
+    "full_name": "Амирхон Хайдаров"
+  },
+  "altazar": {
+    "lichess_login": "altaz",
+    "full_name": "Андрей Азаров"
+  },
+  "grantantonian": {
+    "lichess_login": "gruuuunt",
+    "full_name": "Грант Антонян"
+  },
+  "flopcha": {
+    "lichess_login": "flopcha",
+    "full_name": "Эльвина Акбашева"
+  },
+  "amagdeev": {
+    "lichess_login": "N00bK1ller",
+    "full_name": "Артур Магдеев"
+  },
+  "elenaosipava": {
+    "lichess_login": "ElenaOsipava",
+    "full_name": "Елена Осипова"
+  },
+  "igorfogu": {
+    "lichess_login": "IgorFogu",
+    "full_name": "игорь фогу"
+  },
+  "logumanov": {
+    "lichess_login": "aminought",
+    "full_name": "Александр Логуманов"
+  },
+  "ant-v-zaitsev": {
+    "lichess_login": "gigglop",
+    "full_name": "Антон Зайцев"
+  },
+  "maria-m-v": {
+    "lichess_login": "pandavrunde",
+    "full_name": "Мария Важенина"
+  },
+  "rustamshamsut": {
+    "lichess_login": "Sypoo",
+    "full_name": "Рустам Шамсутдинов"
+  },
+  "sswveedx": {
+    "lichess_login": "swveedx",
+    "full_name": "Давид Гарифуллин"
+  },
+  "ilezhankin": {
+    "lichess_login": "abysseven",
+    "full_name": "Иван Лежанкин"
+  },
+  "zapasoff": {
+    "lichess_login": "Killin88",
+    "full_name": "Николай Запасов"
+  },
+  "zkh789": {
+    "lichess_login": "Zukhriddin789",
+    "full_name": "Тухтапулатов Зухриддин"
+  },
+  "a-chernok": {
+    "lichess_login": "ntrtgvn",
+    "full_name": "Алина Чернокульская"
+  },
+  "slikyumsh": {
+    "lichess_login": "slik1977",
+    "full_name": "Dmitrii Evtiukhov"
+  },
+  "snakemonroe": {
+    "lichess_login": "snakemonroe",
+    "full_name": "Ростислав Бачурин"
+  },
+  "razewall": {
+    "lichess_login": "razewall",
+    "full_name": "Никита Астанин"
+  },
+  "farrux97": {
+    "lichess_login": "farrux997",
+    "full_name": "Фаррух Рустамжонов"
+  },
+  "aastupin": {
+    "lichess_login": "morningstar999",
+    "full_name": "Андрей Ступин"
+  },
+  "doktor3344": {
+    "lichess_login": "electropaskyda",
+    "full_name": "Юдин Георгий"
+  },
+  "nikita-krr": {
+    "lichess_login": "Nikitosina3000",
+    "full_name": "Никита Крюченков"
+  },
+  "denisterentev": {
+    "lichess_login": "ZenitDen",
+    "full_name": "Денис Терентьев"
+  },
+  "amgudym": {
+    "lichess_login": "Temukk",
+    "full_name": "Артём Гудым"
+  },
+  "ts-gorodkova": {
+    "lichess_login": "lublupelmeshkiochen",
+    "full_name": "Ольга Городкова"
+  },
+  "ialobanov": {
+    "lichess_login": "loright",
+    "full_name": "Игорь Лобанов"
+  },
+  "korlatyanu": {
+    "lichess_login": "corlateanu",
+    "full_name": "Anton Korlatianu"
+  },
+  "andkushnir": {
+    "lichess_login": "a-kusha",
+    "full_name": "Кушнир Андрей"
+  },
+  "veevaleria": {
+    "lichess_login": "VEEValeria",
+    "full_name": "целяпина валерия"
+  },
+  "anivila": {
+    "lichess_login": "Anivila",
+    "full_name": "Александр Карпенков"
+  },
+  "pidorisosat": {
+    "lichess_login": "pidorisosat",
+    "full_name": "pidorisosat"
+  },
+  "Tikhonave": {
+    "lichess_login": "tikhonave",
+    "full_name": "Тихон Аверкин"
+  },
+  "arinadolgova": {
+    "lichess_login": "Arina_27",
+    "full_name": "Арина Долгова"
+  },
+  "makar-alex": {
+    "lichess_login": "makarcho",
+    "full_name": "Макар Кудяков"
+  },
+  "nfedorovich": {
+    "lichess_login": "mstrpvp",
+    "full_name": "Никита Федорович"
+  },
+  "imwhen": {
+    "lichess_login": "imwhen",
+    "full_name": "Алекcей Кулаков"
+  },
+  "m-s-elonov": {
+    "lichess_login": "melonov",
+    "full_name": "Максим Елонов"
+  },
+  "Abaranov72": {
+    "lichess_login": "vAlermo_72r",
+    "full_name": "Баранов Александр"
+  },
+  "nusya": {
+    "lichess_login": "annanusya",
+    "full_name": "Анна Иваненко"
+  },
+  "rolandiskein": {
+    "lichess_login": "rolandiskein",
+    "full_name": "Оксана Орешникова"
+  },
+  "egorvatlin": {
+    "lichess_login": "mitaraki",
+    "full_name": "Егор Ватлин"
+  },
+  "kurvanbayev": {
+    "lichess_login": "abror",
+    "full_name": "Курванбоев Аброр"
+  },
+  "lexprigovorov": {
+    "lichess_login": "alexeydtd",
+    "full_name": "Алексей Приговоров"
+  },
+  "i-artamonov": {
+    "lichess_login": "Airtamonov",
+    "full_name": "Илья Артамонов"
+  },
+  "muxammadali12": {
+    "lichess_login": "Muxammadali12",
+    "full_name": "Хакназаров Мухаммадали"
+  },
+  "elizamehti": {
+    "lichess_login": "elizamehti",
+    "full_name": "Элиза Мехтиева"
+  },
+  "ulysedysheva": {
+    "lichess_login": "AveOthello",
+    "full_name": "Ульяна Седышева"
+  },
+  "АртурКироян": {
+    "lichess_login": "АртурКироян",
+    "full_name": "Артур Кироян"
+  },
+  "shernadi": {
+    "lichess_login": "Nadihappy",
+    "full_name": "Надежда Шерстнёва"
+  },
+  "anastasyakich": {
+    "lichess_login": "anastasyakich",
+    "full_name": "Анастасия Кичанова"
+  },
+  "aksyutin134": {
+    "lichess_login": "stolenrolls34",
+    "full_name": "Сергей Аксютин"
+  },
+  "m-pashkov": {
+    "lichess_login": "TheodoreFPS",
+    "full_name": "Михаил Пашков"
+  },
+  "graf-m": {
+    "lichess_login": "graf-m",
+    "full_name": "Антон Мамонов"
+  },
+  "yarikmilik": {
+    "lichess_login": "Yarichegg",
+    "full_name": "Ярослав Черныш"
+  },
+  "zaitsevandrey": {
+    "lichess_login": "machine_solution",
+    "full_name": "Андрей Зайцев"
+  },
+  "qitoplu": {
+    "lichess_login": "valim_bokom",
+    "full_name": "Петров Вячеслав"
+  },
+  "xeldon": {
+    "lichess_login": "xeldon",
+    "full_name": "Злата Ушакова"
+  },
+  "kozlova1991": {
+    "lichess_login": "Lydmila",
+    "full_name": "Людмила Козлова"
+  },
+  "milanayasna": {
+    "lichess_login": "Milana-Yasn",
+    "full_name": "Ясная"
+  }
+}

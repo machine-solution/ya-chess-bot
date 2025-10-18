@@ -1,0 +1,15 @@
+{
+  "id": "jTHminw2",
+  "name": "Yandex Wednesday 8",
+  "setup": "3+1 • Blitz • Rated",
+  "rounds": "9 rounds Swiss",
+  "tournament_type": "swiss",
+  "tournament_category": "open",
+  "datetime": "2025-08-27T18:00:00Z",
+  "date": "2025-08-27",
+  "is_upcoming": false,
+  "is_open": true,
+  "participants_count": 36,
+  "url": "https://lichess.org/swiss/jTHminw2",
+  "status": "finished"
+}

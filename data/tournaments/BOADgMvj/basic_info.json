@@ -1,0 +1,15 @@
+{
+  "id": "BOADgMvj",
+  "name": "Yandex Wednesday Junior 8",
+  "setup": "3+1 • Blitz • Rated",
+  "rounds": "7 rounds Swiss",
+  "tournament_type": "swiss",
+  "tournament_category": "junior",
+  "datetime": "2025-08-27T18:00:00Z",
+  "date": "2025-08-27",
+  "is_upcoming": false,
+  "is_open": false,
+  "participants_count": 8,
+  "url": "https://lichess.org/swiss/BOADgMvj",
+  "status": "finished"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "zYWejO2x",
+  "name": "Yandex Wednesday 5",
+  "setup": "3+1 • Blitz • Rated",
+  "rounds": "9 rounds Swiss",
+  "tournament_type": "swiss",
+  "tournament_category": "open",
+  "datetime": "2025-08-06T17:00:00Z",
+  "date": "2025-08-06",
+  "is_upcoming": false,
+  "is_open": true,
+  "participants_count": 45,
+  "url": "https://lichess.org/swiss/zYWejO2x",
+  "status": "finished"
+}

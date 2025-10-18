@@ -1,0 +1,56 @@
+[
+  {
+    "rank": 1,
+    "username": "Oleg_Karyakin90",
+    "rating": 1185,
+    "points": 4,
+    "tie_break": 8,
+    "provisional": false,
+    "rounds_played": 5
+  },
+  {
+    "rank": 2,
+    "username": "i-vpe",
+    "rating": 1186,
+    "points": 3,
+    "tie_break": 8,
+    "provisional": false,
+    "rounds_played": 5
+  },
+  {
+    "rank": 3,
+    "username": "Misterleag",
+    "rating": 963,
+    "points": 2,
+    "tie_break": 5,
+    "provisional": false,
+    "rounds_played": 3
+  },
+  {
+    "rank": 4,
+    "username": "MrSworm",
+    "rating": 1005,
+    "points": 2,
+    "tie_break": 5,
+    "provisional": false,
+    "rounds_played": 5
+  },
+  {
+    "rank": 5,
+    "username": "Tsynovkin",
+    "rating": 1002,
+    "points": 2,
+    "tie_break": 3.5,
+    "provisional": false,
+    "rounds_played": 5
+  },
+  {
+    "rank": 6,
+    "username": "montykai",
+    "rating": 1149,
+    "points": 2,
+    "tie_break": 3,
+    "provisional": false,
+    "rounds_played": 5
+  }
+]

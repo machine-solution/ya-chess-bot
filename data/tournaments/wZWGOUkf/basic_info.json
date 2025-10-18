@@ -1,0 +1,15 @@
+{
+  "id": "wZWGOUkf",
+  "name": "Yandex Arena 1 Arena",
+  "setup": "3+1 • Blitz • Rated • 1h 30m",
+  "rounds": "Inner team",
+  "tournament_type": "arena",
+  "tournament_category": "open",
+  "datetime": "2025-09-27T09:00:00Z",
+  "date": "2025-09-27",
+  "is_upcoming": false,
+  "is_open": true,
+  "participants_count": 12,
+  "url": "https://lichess.org/tournament/wZWGOUkf",
+  "status": "finished"
+}
